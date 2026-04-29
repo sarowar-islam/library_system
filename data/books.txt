@@ -1,0 +1,1001 @@
+B0001|To Kill a Mockingbird|Harper Lee|Fiction|A gripping tale of racial injustice and childhood innocence in the American South.|4
+B0002|1984|George Orwell|Fiction|A dystopian novel about totalitarianism and surveillance in a bleak future world.|4
+B0003|The Great Gatsby|F. Scott Fitzgerald|Fiction|A tragic love story set in the Jazz Age of 1920s New York.|3
+B0004|Pride and Prejudice|Jane Austen|Romance|A witty romance about Elizabeth Bennet and the proud Mr. Darcy.|2
+B0005|Jane Eyre|Charlotte Brontë|Romance|A gothic romance of a spirited governess and her mysterious employer.|1
+B0006|Wuthering Heights|Emily Brontë|Gothic|A dark tale of passionate love and revenge on the Yorkshire moors.|5
+B0007|The Catcher in the Rye|J.D. Salinger|Fiction|A coming-of-age story about troubled teenager Holden Caulfield.|3
+B0008|Moby-Dick|Herman Melville|Adventure|An epic tale of Captain Ahab's obsession with hunting the white whale.|3
+B0009|Frankenstein|Mary Shelley|Horror|A groundbreaking gothic novel about ambition and scientific hubris.|2
+B0010|The Picture of Dorian Gray|Oscar Wilde|Gothic|A philosophical novel about beauty, morality, and corruption.|3
+B0011|The Hobbit|J.R.R. Tolkien|Fantasy|A hobbit's unexpected adventure in a world of dragons and magic.|2
+B0012|The Lord of the Rings: The Fellowship of the Ring|J.R.R. Tolkien|Fantasy|Epic fantasy quest to destroy a powerful ring in Middle-earth.|3
+B0013|Harry Potter and the Sorcerer's Stone|J.K. Rowling|Fantasy|A young wizard discovers his magical heritage at Hogwarts School.|3
+B0014|Harry Potter and the Chamber of Secrets|J.K. Rowling|Fantasy|Harry's second year at Hogwarts brings mysterious dangers.|1
+B0015|Harry Potter and the Prisoner of Azkaban|J.K. Rowling|Fantasy|An escaped prisoner and dementors threaten Harry's safety.|4
+B0016|A Game of Thrones|George R.R. Martin|Fantasy|Complex political intrigue and warfare in a medieval fantasy realm.|5
+B0017|The Name of the Wind|Patrick Rothfuss|Fantasy|A beautiful tale of a legendary magician recounting his past.|5
+B0018|Mistborn|Brandon Sanderson|Fantasy|Epic fantasy with magic systems and a protagonist seeking freedom.|1
+B0019|The Way of Kings|Brandon Sanderson|Fantasy|An expansive fantasy epic with multiple POV characters and deep world-building.|3
+B0020|Eragon|Christopher Paolini|Fantasy|A young farm boy discovers a dragon egg and becomes a dragon rider.|5
+B0021|Dune|Frank Herbert|Science Fiction|Epic space opera about politics, religion, and control of a desert planet.|4
+B0022|The Foundation|Isaac Asimov|Science Fiction|A brilliant mathematician attempts to preserve civilization through psychohistory.|1
+B0023|Brave New World|Aldous Huxley|Science Fiction|A disturbing vision of a future society driven by conformity and pleasure.|5
+B0024|Neuromancer|William Gibson|Science Fiction|A cyberpunk classic about a washed-up computer hacker hired for one last job.|4
+B0025|The Martian|Andy Weir|Science Fiction|A stranded astronaut uses his ingenuity to survive on Mars.|5
+B0026|Ready Player One|Ernest Cline|Science Fiction|A treasure hunt in a massive virtual reality world.|2
+B0027|Ender's Game|Orson Scott Card|Science Fiction|A brilliant child is trained to command an alien war.|2
+B0028|Foundation's Edge|Isaac Asimov|Science Fiction|Characters travel to discovers the hidden purpose of the Foundation.|5
+B0029|Snow Crash|Neal Stephenson|Science Fiction|A pizza delivery driver becomes a hacker in a cyberpunk future.|4
+B0030|The Left Hand of Darkness|Ursula K. Le Guin|Science Fiction|An envoy explores a planet of gender-fluid aliens.|1
+B0031|The Girl with the Dragon Tattoo|Stieg Larsson|Mystery|A journalist and a hacker investigate a decades-old disappearance.|3
+B0032|The Girl Who Played with Fire|Stieg Larsson|Thriller|Lisbeth Salander's dangerous past catches up with her.|4
+B0033|The Girl Who Kicked the Hornets' Nest|Stieg Larsson|Thriller|The final installment of the Millennium series brings revelations.|4
+B0034|Gone Girl|Gillian Flynn|Thriller|A twisted tale of marriage, lies, and murder on the anniversary of a disappearance.|1
+B0035|The Da Vinci Code|Dan Brown|Mystery|A symbologist races against time to solve an ancient religious mystery.|2
+B0036|Angels & Demons|Dan Brown|Thriller|A physicist and a symbologist uncover a Vatican conspiracy.|1
+B0037|The Silence of the Lambs|Thomas Harris|Thriller|An FBI trainee seeks help from a brilliant cannibal psychopath.|1
+B0038|Murder on the Orient Express|Agatha Christie|Mystery|Detective Hercule Poirot solves a locked-room train murder.|1
+B0039|And Then There Were None|Agatha Christie|Mystery|Ten strangers are summoned to an island and killed one by one.|5
+B0040|The Hound of the Baskervilles|Arthur Conan Doyle|Mystery|Sherlock Holmes investigates a supernatural curse in the moors.|4
+B0041|The Shining|Stephen King|Horror|A family caretaker goes mad in an isolated haunted hotel during winter.|3
+B0042|It|Stephen King|Horror|A group of childhood friends battle an ancient evil entity.|4
+B0043|The Stand|Stephen King|Horror|Survivors of a apocalyptic plague struggle for power and survival.|3
+B0044|Dracula|Bram Stoker|Horror|The classic vampire novel told through letters and diary entries.|1
+B0045|Poe's Complete Works|Edgar Allan Poe|Horror|A collection of dark and atmospheric short stories and poems.|3
+B0046|The Exorcist|William Peter Blatty|Horror|Priests battle demonic possession in a terrifying fight for a girl's soul.|2
+B0047|House of Leaves|Mark Z. Danielewski|Horror|A mind-bending horror novel about a house larger on the inside.|5
+B0048|The Haunting of Hill House|Shirley Jackson|Horror|A psychological gothic novel about a haunted mansion and disturbed minds.|2
+B0049|Misery|Stephen King|Horror|A famous author is held captive by an obsessed fan.|3
+B0050|The Ring|Koji Suzuki|Horror|A cursed videotape kills anyone who watches it within seven days.|3
+B0051|Outlander|Diana Gabaldon|Romance|A time-traveling woman falls in love with a Highland warrior.|4
+B0052|The Notebook|Nicholas Sparks|Romance|A touching love story spanning decades separated by class.|5
+B0053|Me Before You|Jojo Moyes|Romance|A caregiver falls in love with her disabled employer.|5
+B0054|The Fault in Our Stars|John Green|Romance|Two teenagers with cancer share a profound love story.|1
+B0055|A Walk to Remember|Nicholas Sparks|Romance|Young love is tested by a girl's terminal illness.|4
+B0056|Bridgerton: The Duke and I|Julia Quinn|Romance|A lonely noblewoman and a duke form an unexpected partnership.|4
+B0057|Pride and Prejudice and Zombies|Seth Grahame-Smith|Romance|Jane Austen's classic with added zombie apocalypse.|3
+B0058|The Time Traveler's Wife|Audrey Niffenegger|Romance|A man with a condition that makes him time travel loves a woman.|5
+B0059|Beautiful|Christina Lauren|Romance|A musician and an artist discover passion and healing.|1
+B0060|It Ends with Us|Colleen Hoover|Romance|A woman faces domestic violence in her relationship.|1
+B0061|The Adventures of Sherlock Holmes|Arthur Conan Doyle|Adventure|A collection of detective stories featuring the brilliant Sherlock Holmes.|1
+B0062|Around the World in Eighty Days|Jules Verne|Adventure|A wealthy man races around the globe to win a wager.|4
+B0063|Journey to the Center of the Earth|Jules Verne|Adventure|Explorers discover a hidden world beneath the Earth's surface.|3
+B0064|The Count of Monte Cristo|Alexandre Dumas|Adventure|A wrongly imprisoned man escapes and seeks elaborate revenge.|1
+B0065|The Three Musketeers|Alexandre Dumas|Adventure|A young man joins three musketeers in swashbuckling adventures.|2
+B0066|Treasure Island|Robert Louis Stevenson|Adventure|A boy joins a search for pirate treasure on a dangerous island.|4
+B0067|The Bourne Identity|Robert Ludlum|Thriller|A highly trained assassin with amnesia must discover who he is.|5
+B0068|The Bourne Supremacy|Robert Ludlum|Thriller|Jason Bourne goes on the run while being hunted.|1
+B0069|The Bourne Ultimatum|Robert Ludlum|Thriller|The final revelation of Jason Bourne's true identity.|4
+B0070|The Hunt for Red October|Tom Clancy|Thriller|A Soviet submarine captain defects to the West.|5
+B0071|All the Light We Cannot See|Anthony Doerr|Historical|A blind French girl and a German boy's lives intertwine during WWII.|4
+B0072|The Book Thief|Markus Zusak|Historical|A girl steals books during Nazi Germany and shares them.|4
+B0073|The Nightingale|Kristin Hannah|Historical|Two sisters survive and resist during the Nazi occupation of France.|4
+B0074|Code Name Verity|Elizabeth Wein|Historical|Two girls in WWII are caught in a web of espionage and secrets.|4
+B0075|The Pillars of the Earth|Ken Follett|Historical|An epic spanning a century of cathedral building and family drama.|2
+B0076|Wolf Hall|Hilary Mantel|Historical|A reimagining of Thomas Cromwell's rise to power in Tudor England.|5
+B0077|I, Claudius|Robert Graves|Historical|The autobiography of a Roman emperor navigating political treachery.|1
+B0078|Beloved|Toni Morrison|Historical|A former slave living free is haunted by her traumatic past.|4
+B0079|The Underground Railroad|Colson Whitehead|Historical|An alternate history where the Underground Railroad is a real train.|3
+B0080|Pachinko|Min Jin Lee|Historical|Three generations of a Korean family endure colonization and war.|5
+B0081|Educated|Tara Westover|Memoir|A woman raised by survivalists escapes to get an education.|4
+B0082|Becoming|Michelle Obama|Memoir|The former First Lady's journey from Chicago to the White House.|4
+B0083|I Am Malala|Malala Yousafzai|Biography|A girl's fight for education rights after a Taliban attack.|3
+B0084|The Diary of Anne Frank|Anne Frank|Memoir|A Jewish girl's diary during the Nazi occupation of Holland.|1
+B0085|Long Walk to Freedom|Nelson Mandela|Memoir|An anti-apartheid activist's struggle and path to presidency.|4
+B0086|My Life|Bill Clinton|Memoir|The 42nd president reflects on his political career and personal life.|2
+B0087|A Brief History of My Family Curse|Christopher Buckley|Memoir|A humorous family memoir filled with eccentric relatives.|5
+B0088|When Breath Becomes Air|Paul Kalanithi|Memoir|A neurosurgeon confronts mortality when diagnosed with terminal cancer.|2
+B0089|Born a Crime|Trevor Noah|Memoir|A South African comedian's childhood during apartheid.|1
+B0090|The Girl, Interrupted|Susanna Kaysen|Memoir|A woman's memoir of mental illness and psychiatric hospitalization.|4
+B0091|To Kill a Mockingbird (Volume 2)|Harper Lee|Fiction|A gripping tale of racial injustice and childhood innocence in the American South.|3
+B0092|1984 (Volume 2)|George Orwell|Fiction|A dystopian novel about totalitarianism and surveillance in a bleak future world.|5
+B0093|The Great Gatsby (Volume 2)|F. Scott Fitzgerald|Fiction|A tragic love story set in the Jazz Age of 1920s New York.|1
+B0094|Pride and Prejudice (Volume 2)|Jane Austen|Romance|A witty romance about Elizabeth Bennet and the proud Mr. Darcy.|3
+B0095|Jane Eyre (Volume 2)|Charlotte Brontë|Romance|A gothic romance of a spirited governess and her mysterious employer.|4
+B0096|Wuthering Heights (Volume 2)|Emily Brontë|Gothic|A dark tale of passionate love and revenge on the Yorkshire moors.|3
+B0097|The Catcher in the Rye (Volume 2)|J.D. Salinger|Fiction|A coming-of-age story about troubled teenager Holden Caulfield.|1
+B0098|Moby-Dick (Volume 2)|Herman Melville|Adventure|An epic tale of Captain Ahab's obsession with hunting the white whale.|2
+B0099|Frankenstein (Volume 2)|Mary Shelley|Horror|A groundbreaking gothic novel about ambition and scientific hubris.|4
+B0100|The Picture of Dorian Gray (Volume 2)|Oscar Wilde|Gothic|A philosophical novel about beauty, morality, and corruption.|1
+B0101|The Hobbit (Volume 2)|J.R.R. Tolkien|Fantasy|A hobbit's unexpected adventure in a world of dragons and magic.|1
+B0102|The Lord of the Rings: The Fellowship of the Ring (Volume 2)|J.R.R. Tolkien|Fantasy|Epic fantasy quest to destroy a powerful ring in Middle-earth.|4
+B0103|Harry Potter and the Sorcerer's Stone (Volume 2)|J.K. Rowling|Fantasy|A young wizard discovers his magical heritage at Hogwarts School.|3
+B0104|Harry Potter and the Chamber of Secrets (Volume 2)|J.K. Rowling|Fantasy|Harry's second year at Hogwarts brings mysterious dangers.|3
+B0105|Harry Potter and the Prisoner of Azkaban (Volume 2)|J.K. Rowling|Fantasy|An escaped prisoner and dementors threaten Harry's safety.|3
+B0106|A Game of Thrones (Volume 2)|George R.R. Martin|Fantasy|Complex political intrigue and warfare in a medieval fantasy realm.|5
+B0107|The Name of the Wind (Volume 2)|Patrick Rothfuss|Fantasy|A beautiful tale of a legendary magician recounting his past.|5
+B0108|Mistborn (Volume 2)|Brandon Sanderson|Fantasy|Epic fantasy with magic systems and a protagonist seeking freedom.|5
+B0109|The Way of Kings (Volume 2)|Brandon Sanderson|Fantasy|An expansive fantasy epic with multiple POV characters and deep world-building.|4
+B0110|Eragon (Volume 2)|Christopher Paolini|Fantasy|A young farm boy discovers a dragon egg and becomes a dragon rider.|1
+B0111|Dune (Volume 2)|Frank Herbert|Science Fiction|Epic space opera about politics, religion, and control of a desert planet.|4
+B0112|The Foundation (Volume 2)|Isaac Asimov|Science Fiction|A brilliant mathematician attempts to preserve civilization through psychohistory.|2
+B0113|Brave New World (Volume 2)|Aldous Huxley|Science Fiction|A disturbing vision of a future society driven by conformity and pleasure.|4
+B0114|Neuromancer (Volume 2)|William Gibson|Science Fiction|A cyberpunk classic about a washed-up computer hacker hired for one last job.|2
+B0115|The Martian (Volume 2)|Andy Weir|Science Fiction|A stranded astronaut uses his ingenuity to survive on Mars.|4
+B0116|Ready Player One (Volume 2)|Ernest Cline|Science Fiction|A treasure hunt in a massive virtual reality world.|2
+B0117|Ender's Game (Volume 2)|Orson Scott Card|Science Fiction|A brilliant child is trained to command an alien war.|2
+B0118|Foundation's Edge (Volume 2)|Isaac Asimov|Science Fiction|Characters travel to discovers the hidden purpose of the Foundation.|2
+B0119|Snow Crash (Volume 2)|Neal Stephenson|Science Fiction|A pizza delivery driver becomes a hacker in a cyberpunk future.|4
+B0120|The Left Hand of Darkness (Volume 2)|Ursula K. Le Guin|Science Fiction|An envoy explores a planet of gender-fluid aliens.|1
+B0121|The Girl with the Dragon Tattoo (Volume 2)|Stieg Larsson|Mystery|A journalist and a hacker investigate a decades-old disappearance.|4
+B0122|The Girl Who Played with Fire (Volume 2)|Stieg Larsson|Thriller|Lisbeth Salander's dangerous past catches up with her.|4
+B0123|The Girl Who Kicked the Hornets' Nest (Volume 2)|Stieg Larsson|Thriller|The final installment of the Millennium series brings revelations.|5
+B0124|Gone Girl (Volume 2)|Gillian Flynn|Thriller|A twisted tale of marriage, lies, and murder on the anniversary of a disappearance.|3
+B0125|The Da Vinci Code (Volume 2)|Dan Brown|Mystery|A symbologist races against time to solve an ancient religious mystery.|5
+B0126|Angels & Demons (Volume 2)|Dan Brown|Thriller|A physicist and a symbologist uncover a Vatican conspiracy.|4
+B0127|The Silence of the Lambs (Volume 2)|Thomas Harris|Thriller|An FBI trainee seeks help from a brilliant cannibal psychopath.|5
+B0128|Murder on the Orient Express (Volume 2)|Agatha Christie|Mystery|Detective Hercule Poirot solves a locked-room train murder.|2
+B0129|And Then There Were None (Volume 2)|Agatha Christie|Mystery|Ten strangers are summoned to an island and killed one by one.|1
+B0130|The Hound of the Baskervilles (Volume 2)|Arthur Conan Doyle|Mystery|Sherlock Holmes investigates a supernatural curse in the moors.|5
+B0131|The Shining (Volume 2)|Stephen King|Horror|A family caretaker goes mad in an isolated haunted hotel during winter.|4
+B0132|It (Volume 2)|Stephen King|Horror|A group of childhood friends battle an ancient evil entity.|5
+B0133|The Stand (Volume 2)|Stephen King|Horror|Survivors of a apocalyptic plague struggle for power and survival.|1
+B0134|Dracula (Volume 2)|Bram Stoker|Horror|The classic vampire novel told through letters and diary entries.|5
+B0135|Poe's Complete Works (Volume 2)|Edgar Allan Poe|Horror|A collection of dark and atmospheric short stories and poems.|1
+B0136|The Exorcist (Volume 2)|William Peter Blatty|Horror|Priests battle demonic possession in a terrifying fight for a girl's soul.|4
+B0137|House of Leaves (Volume 2)|Mark Z. Danielewski|Horror|A mind-bending horror novel about a house larger on the inside.|2
+B0138|The Haunting of Hill House (Volume 2)|Shirley Jackson|Horror|A psychological gothic novel about a haunted mansion and disturbed minds.|5
+B0139|Misery (Volume 2)|Stephen King|Horror|A famous author is held captive by an obsessed fan.|2
+B0140|The Ring (Volume 2)|Koji Suzuki|Horror|A cursed videotape kills anyone who watches it within seven days.|1
+B0141|Outlander (Volume 2)|Diana Gabaldon|Romance|A time-traveling woman falls in love with a Highland warrior.|3
+B0142|The Notebook (Volume 2)|Nicholas Sparks|Romance|A touching love story spanning decades separated by class.|3
+B0143|Me Before You (Volume 2)|Jojo Moyes|Romance|A caregiver falls in love with her disabled employer.|2
+B0144|The Fault in Our Stars (Volume 2)|John Green|Romance|Two teenagers with cancer share a profound love story.|2
+B0145|A Walk to Remember (Volume 2)|Nicholas Sparks|Romance|Young love is tested by a girl's terminal illness.|4
+B0146|Bridgerton: The Duke and I (Volume 2)|Julia Quinn|Romance|A lonely noblewoman and a duke form an unexpected partnership.|2
+B0147|Pride and Prejudice and Zombies (Volume 2)|Seth Grahame-Smith|Romance|Jane Austen's classic with added zombie apocalypse.|1
+B0148|The Time Traveler's Wife (Volume 2)|Audrey Niffenegger|Romance|A man with a condition that makes him time travel loves a woman.|2
+B0149|Beautiful (Volume 2)|Christina Lauren|Romance|A musician and an artist discover passion and healing.|2
+B0150|It Ends with Us (Volume 2)|Colleen Hoover|Romance|A woman faces domestic violence in her relationship.|1
+B0151|The Adventures of Sherlock Holmes (Volume 2)|Arthur Conan Doyle|Adventure|A collection of detective stories featuring the brilliant Sherlock Holmes.|4
+B0152|Around the World in Eighty Days (Volume 2)|Jules Verne|Adventure|A wealthy man races around the globe to win a wager.|4
+B0153|Journey to the Center of the Earth (Volume 2)|Jules Verne|Adventure|Explorers discover a hidden world beneath the Earth's surface.|1
+B0154|The Count of Monte Cristo (Volume 2)|Alexandre Dumas|Adventure|A wrongly imprisoned man escapes and seeks elaborate revenge.|4
+B0155|The Three Musketeers (Volume 2)|Alexandre Dumas|Adventure|A young man joins three musketeers in swashbuckling adventures.|4
+B0156|Treasure Island (Volume 2)|Robert Louis Stevenson|Adventure|A boy joins a search for pirate treasure on a dangerous island.|2
+B0157|The Bourne Identity (Volume 2)|Robert Ludlum|Thriller|A highly trained assassin with amnesia must discover who he is.|4
+B0158|The Bourne Supremacy (Volume 2)|Robert Ludlum|Thriller|Jason Bourne goes on the run while being hunted.|3
+B0159|The Bourne Ultimatum (Volume 2)|Robert Ludlum|Thriller|The final revelation of Jason Bourne's true identity.|5
+B0160|The Hunt for Red October (Volume 2)|Tom Clancy|Thriller|A Soviet submarine captain defects to the West.|1
+B0161|All the Light We Cannot See (Volume 2)|Anthony Doerr|Historical|A blind French girl and a German boy's lives intertwine during WWII.|5
+B0162|The Book Thief (Volume 2)|Markus Zusak|Historical|A girl steals books during Nazi Germany and shares them.|2
+B0163|The Nightingale (Volume 2)|Kristin Hannah|Historical|Two sisters survive and resist during the Nazi occupation of France.|1
+B0164|Code Name Verity (Volume 2)|Elizabeth Wein|Historical|Two girls in WWII are caught in a web of espionage and secrets.|4
+B0165|The Pillars of the Earth (Volume 2)|Ken Follett|Historical|An epic spanning a century of cathedral building and family drama.|1
+B0166|Wolf Hall (Volume 2)|Hilary Mantel|Historical|A reimagining of Thomas Cromwell's rise to power in Tudor England.|4
+B0167|I, Claudius (Volume 2)|Robert Graves|Historical|The autobiography of a Roman emperor navigating political treachery.|5
+B0168|Beloved (Volume 2)|Toni Morrison|Historical|A former slave living free is haunted by her traumatic past.|1
+B0169|The Underground Railroad (Volume 2)|Colson Whitehead|Historical|An alternate history where the Underground Railroad is a real train.|1
+B0170|Pachinko (Volume 2)|Min Jin Lee|Historical|Three generations of a Korean family endure colonization and war.|1
+B0171|Educated (Volume 2)|Tara Westover|Memoir|A woman raised by survivalists escapes to get an education.|4
+B0172|Becoming (Volume 2)|Michelle Obama|Memoir|The former First Lady's journey from Chicago to the White House.|5
+B0173|I Am Malala (Volume 2)|Malala Yousafzai|Biography|A girl's fight for education rights after a Taliban attack.|3
+B0174|The Diary of Anne Frank (Volume 2)|Anne Frank|Memoir|A Jewish girl's diary during the Nazi occupation of Holland.|2
+B0175|Long Walk to Freedom (Volume 2)|Nelson Mandela|Memoir|An anti-apartheid activist's struggle and path to presidency.|5
+B0176|My Life (Volume 2)|Bill Clinton|Memoir|The 42nd president reflects on his political career and personal life.|5
+B0177|A Brief History of My Family Curse (Volume 2)|Christopher Buckley|Memoir|A humorous family memoir filled with eccentric relatives.|2
+B0178|When Breath Becomes Air (Volume 2)|Paul Kalanithi|Memoir|A neurosurgeon confronts mortality when diagnosed with terminal cancer.|2
+B0179|Born a Crime (Volume 2)|Trevor Noah|Memoir|A South African comedian's childhood during apartheid.|2
+B0180|The Girl, Interrupted (Volume 2)|Susanna Kaysen|Memoir|A woman's memoir of mental illness and psychiatric hospitalization.|1
+B0181|To Kill a Mockingbird (Volume 3)|Harper Lee|Fiction|A gripping tale of racial injustice and childhood innocence in the American South.|3
+B0182|1984 (Volume 3)|George Orwell|Fiction|A dystopian novel about totalitarianism and surveillance in a bleak future world.|5
+B0183|The Great Gatsby (Volume 3)|F. Scott Fitzgerald|Fiction|A tragic love story set in the Jazz Age of 1920s New York.|5
+B0184|Pride and Prejudice (Volume 3)|Jane Austen|Romance|A witty romance about Elizabeth Bennet and the proud Mr. Darcy.|2
+B0185|Jane Eyre (Volume 3)|Charlotte Brontë|Romance|A gothic romance of a spirited governess and her mysterious employer.|5
+B0186|Wuthering Heights (Volume 3)|Emily Brontë|Gothic|A dark tale of passionate love and revenge on the Yorkshire moors.|1
+B0187|The Catcher in the Rye (Volume 3)|J.D. Salinger|Fiction|A coming-of-age story about troubled teenager Holden Caulfield.|2
+B0188|Moby-Dick (Volume 3)|Herman Melville|Adventure|An epic tale of Captain Ahab's obsession with hunting the white whale.|2
+B0189|Frankenstein (Volume 3)|Mary Shelley|Horror|A groundbreaking gothic novel about ambition and scientific hubris.|4
+B0190|The Picture of Dorian Gray (Volume 3)|Oscar Wilde|Gothic|A philosophical novel about beauty, morality, and corruption.|2
+B0191|The Hobbit (Volume 3)|J.R.R. Tolkien|Fantasy|A hobbit's unexpected adventure in a world of dragons and magic.|3
+B0192|The Lord of the Rings: The Fellowship of the Ring (Volume 3)|J.R.R. Tolkien|Fantasy|Epic fantasy quest to destroy a powerful ring in Middle-earth.|4
+B0193|Harry Potter and the Sorcerer's Stone (Volume 3)|J.K. Rowling|Fantasy|A young wizard discovers his magical heritage at Hogwarts School.|5
+B0194|Harry Potter and the Chamber of Secrets (Volume 3)|J.K. Rowling|Fantasy|Harry's second year at Hogwarts brings mysterious dangers.|1
+B0195|Harry Potter and the Prisoner of Azkaban (Volume 3)|J.K. Rowling|Fantasy|An escaped prisoner and dementors threaten Harry's safety.|4
+B0196|A Game of Thrones (Volume 3)|George R.R. Martin|Fantasy|Complex political intrigue and warfare in a medieval fantasy realm.|2
+B0197|The Name of the Wind (Volume 3)|Patrick Rothfuss|Fantasy|A beautiful tale of a legendary magician recounting his past.|2
+B0198|Mistborn (Volume 3)|Brandon Sanderson|Fantasy|Epic fantasy with magic systems and a protagonist seeking freedom.|5
+B0199|The Way of Kings (Volume 3)|Brandon Sanderson|Fantasy|An expansive fantasy epic with multiple POV characters and deep world-building.|2
+B0200|Eragon (Volume 3)|Christopher Paolini|Fantasy|A young farm boy discovers a dragon egg and becomes a dragon rider.|1
+B0201|Dune (Volume 3)|Frank Herbert|Science Fiction|Epic space opera about politics, religion, and control of a desert planet.|1
+B0202|The Foundation (Volume 3)|Isaac Asimov|Science Fiction|A brilliant mathematician attempts to preserve civilization through psychohistory.|1
+B0203|Brave New World (Volume 3)|Aldous Huxley|Science Fiction|A disturbing vision of a future society driven by conformity and pleasure.|3
+B0204|Neuromancer (Volume 3)|William Gibson|Science Fiction|A cyberpunk classic about a washed-up computer hacker hired for one last job.|4
+B0205|The Martian (Volume 3)|Andy Weir|Science Fiction|A stranded astronaut uses his ingenuity to survive on Mars.|1
+B0206|Ready Player One (Volume 3)|Ernest Cline|Science Fiction|A treasure hunt in a massive virtual reality world.|4
+B0207|Ender's Game (Volume 3)|Orson Scott Card|Science Fiction|A brilliant child is trained to command an alien war.|1
+B0208|Foundation's Edge (Volume 3)|Isaac Asimov|Science Fiction|Characters travel to discovers the hidden purpose of the Foundation.|1
+B0209|Snow Crash (Volume 3)|Neal Stephenson|Science Fiction|A pizza delivery driver becomes a hacker in a cyberpunk future.|2
+B0210|The Left Hand of Darkness (Volume 3)|Ursula K. Le Guin|Science Fiction|An envoy explores a planet of gender-fluid aliens.|2
+B0211|The Girl with the Dragon Tattoo (Volume 3)|Stieg Larsson|Mystery|A journalist and a hacker investigate a decades-old disappearance.|4
+B0212|The Girl Who Played with Fire (Volume 3)|Stieg Larsson|Thriller|Lisbeth Salander's dangerous past catches up with her.|1
+B0213|The Girl Who Kicked the Hornets' Nest (Volume 3)|Stieg Larsson|Thriller|The final installment of the Millennium series brings revelations.|4
+B0214|Gone Girl (Volume 3)|Gillian Flynn|Thriller|A twisted tale of marriage, lies, and murder on the anniversary of a disappearance.|1
+B0215|The Da Vinci Code (Volume 3)|Dan Brown|Mystery|A symbologist races against time to solve an ancient religious mystery.|1
+B0216|Angels & Demons (Volume 3)|Dan Brown|Thriller|A physicist and a symbologist uncover a Vatican conspiracy.|4
+B0217|The Silence of the Lambs (Volume 3)|Thomas Harris|Thriller|An FBI trainee seeks help from a brilliant cannibal psychopath.|1
+B0218|Murder on the Orient Express (Volume 3)|Agatha Christie|Mystery|Detective Hercule Poirot solves a locked-room train murder.|1
+B0219|And Then There Were None (Volume 3)|Agatha Christie|Mystery|Ten strangers are summoned to an island and killed one by one.|3
+B0220|The Hound of the Baskervilles (Volume 3)|Arthur Conan Doyle|Mystery|Sherlock Holmes investigates a supernatural curse in the moors.|2
+B0221|The Shining (Volume 3)|Stephen King|Horror|A family caretaker goes mad in an isolated haunted hotel during winter.|4
+B0222|It (Volume 3)|Stephen King|Horror|A group of childhood friends battle an ancient evil entity.|5
+B0223|The Stand (Volume 3)|Stephen King|Horror|Survivors of a apocalyptic plague struggle for power and survival.|5
+B0224|Dracula (Volume 3)|Bram Stoker|Horror|The classic vampire novel told through letters and diary entries.|2
+B0225|Poe's Complete Works (Volume 3)|Edgar Allan Poe|Horror|A collection of dark and atmospheric short stories and poems.|3
+B0226|The Exorcist (Volume 3)|William Peter Blatty|Horror|Priests battle demonic possession in a terrifying fight for a girl's soul.|3
+B0227|House of Leaves (Volume 3)|Mark Z. Danielewski|Horror|A mind-bending horror novel about a house larger on the inside.|2
+B0228|The Haunting of Hill House (Volume 3)|Shirley Jackson|Horror|A psychological gothic novel about a haunted mansion and disturbed minds.|1
+B0229|Misery (Volume 3)|Stephen King|Horror|A famous author is held captive by an obsessed fan.|3
+B0230|The Ring (Volume 3)|Koji Suzuki|Horror|A cursed videotape kills anyone who watches it within seven days.|1
+B0231|Outlander (Volume 3)|Diana Gabaldon|Romance|A time-traveling woman falls in love with a Highland warrior.|3
+B0232|The Notebook (Volume 3)|Nicholas Sparks|Romance|A touching love story spanning decades separated by class.|5
+B0233|Me Before You (Volume 3)|Jojo Moyes|Romance|A caregiver falls in love with her disabled employer.|2
+B0234|The Fault in Our Stars (Volume 3)|John Green|Romance|Two teenagers with cancer share a profound love story.|4
+B0235|A Walk to Remember (Volume 3)|Nicholas Sparks|Romance|Young love is tested by a girl's terminal illness.|4
+B0236|Bridgerton: The Duke and I (Volume 3)|Julia Quinn|Romance|A lonely noblewoman and a duke form an unexpected partnership.|2
+B0237|Pride and Prejudice and Zombies (Volume 3)|Seth Grahame-Smith|Romance|Jane Austen's classic with added zombie apocalypse.|1
+B0238|The Time Traveler's Wife (Volume 3)|Audrey Niffenegger|Romance|A man with a condition that makes him time travel loves a woman.|3
+B0239|Beautiful (Volume 3)|Christina Lauren|Romance|A musician and an artist discover passion and healing.|4
+B0240|It Ends with Us (Volume 3)|Colleen Hoover|Romance|A woman faces domestic violence in her relationship.|3
+B0241|The Adventures of Sherlock Holmes (Volume 3)|Arthur Conan Doyle|Adventure|A collection of detective stories featuring the brilliant Sherlock Holmes.|5
+B0242|Around the World in Eighty Days (Volume 3)|Jules Verne|Adventure|A wealthy man races around the globe to win a wager.|5
+B0243|Journey to the Center of the Earth (Volume 3)|Jules Verne|Adventure|Explorers discover a hidden world beneath the Earth's surface.|2
+B0244|The Count of Monte Cristo (Volume 3)|Alexandre Dumas|Adventure|A wrongly imprisoned man escapes and seeks elaborate revenge.|5
+B0245|The Three Musketeers (Volume 3)|Alexandre Dumas|Adventure|A young man joins three musketeers in swashbuckling adventures.|1
+B0246|Treasure Island (Volume 3)|Robert Louis Stevenson|Adventure|A boy joins a search for pirate treasure on a dangerous island.|2
+B0247|The Bourne Identity (Volume 3)|Robert Ludlum|Thriller|A highly trained assassin with amnesia must discover who he is.|1
+B0248|The Bourne Supremacy (Volume 3)|Robert Ludlum|Thriller|Jason Bourne goes on the run while being hunted.|4
+B0249|The Bourne Ultimatum (Volume 3)|Robert Ludlum|Thriller|The final revelation of Jason Bourne's true identity.|4
+B0250|The Hunt for Red October (Volume 3)|Tom Clancy|Thriller|A Soviet submarine captain defects to the West.|2
+B0251|All the Light We Cannot See (Volume 3)|Anthony Doerr|Historical|A blind French girl and a German boy's lives intertwine during WWII.|4
+B0252|The Book Thief (Volume 3)|Markus Zusak|Historical|A girl steals books during Nazi Germany and shares them.|1
+B0253|The Nightingale (Volume 3)|Kristin Hannah|Historical|Two sisters survive and resist during the Nazi occupation of France.|4
+B0254|Code Name Verity (Volume 3)|Elizabeth Wein|Historical|Two girls in WWII are caught in a web of espionage and secrets.|4
+B0255|The Pillars of the Earth (Volume 3)|Ken Follett|Historical|An epic spanning a century of cathedral building and family drama.|4
+B0256|Wolf Hall (Volume 3)|Hilary Mantel|Historical|A reimagining of Thomas Cromwell's rise to power in Tudor England.|3
+B0257|I, Claudius (Volume 3)|Robert Graves|Historical|The autobiography of a Roman emperor navigating political treachery.|1
+B0258|Beloved (Volume 3)|Toni Morrison|Historical|A former slave living free is haunted by her traumatic past.|2
+B0259|The Underground Railroad (Volume 3)|Colson Whitehead|Historical|An alternate history where the Underground Railroad is a real train.|5
+B0260|Pachinko (Volume 3)|Min Jin Lee|Historical|Three generations of a Korean family endure colonization and war.|4
+B0261|Educated (Volume 3)|Tara Westover|Memoir|A woman raised by survivalists escapes to get an education.|3
+B0262|Becoming (Volume 3)|Michelle Obama|Memoir|The former First Lady's journey from Chicago to the White House.|2
+B0263|I Am Malala (Volume 3)|Malala Yousafzai|Biography|A girl's fight for education rights after a Taliban attack.|1
+B0264|The Diary of Anne Frank (Volume 3)|Anne Frank|Memoir|A Jewish girl's diary during the Nazi occupation of Holland.|3
+B0265|Long Walk to Freedom (Volume 3)|Nelson Mandela|Memoir|An anti-apartheid activist's struggle and path to presidency.|1
+B0266|My Life (Volume 3)|Bill Clinton|Memoir|The 42nd president reflects on his political career and personal life.|3
+B0267|A Brief History of My Family Curse (Volume 3)|Christopher Buckley|Memoir|A humorous family memoir filled with eccentric relatives.|2
+B0268|When Breath Becomes Air (Volume 3)|Paul Kalanithi|Memoir|A neurosurgeon confronts mortality when diagnosed with terminal cancer.|5
+B0269|Born a Crime (Volume 3)|Trevor Noah|Memoir|A South African comedian's childhood during apartheid.|1
+B0270|The Girl, Interrupted (Volume 3)|Susanna Kaysen|Memoir|A woman's memoir of mental illness and psychiatric hospitalization.|2
+B0271|To Kill a Mockingbird (Volume 4)|Harper Lee|Fiction|A gripping tale of racial injustice and childhood innocence in the American South.|1
+B0272|1984 (Volume 4)|George Orwell|Fiction|A dystopian novel about totalitarianism and surveillance in a bleak future world.|2
+B0273|The Great Gatsby (Volume 4)|F. Scott Fitzgerald|Fiction|A tragic love story set in the Jazz Age of 1920s New York.|4
+B0274|Pride and Prejudice (Volume 4)|Jane Austen|Romance|A witty romance about Elizabeth Bennet and the proud Mr. Darcy.|3
+B0275|Jane Eyre (Volume 4)|Charlotte Brontë|Romance|A gothic romance of a spirited governess and her mysterious employer.|3
+B0276|Wuthering Heights (Volume 4)|Emily Brontë|Gothic|A dark tale of passionate love and revenge on the Yorkshire moors.|3
+B0277|The Catcher in the Rye (Volume 4)|J.D. Salinger|Fiction|A coming-of-age story about troubled teenager Holden Caulfield.|2
+B0278|Moby-Dick (Volume 4)|Herman Melville|Adventure|An epic tale of Captain Ahab's obsession with hunting the white whale.|3
+B0279|Frankenstein (Volume 4)|Mary Shelley|Horror|A groundbreaking gothic novel about ambition and scientific hubris.|3
+B0280|The Picture of Dorian Gray (Volume 4)|Oscar Wilde|Gothic|A philosophical novel about beauty, morality, and corruption.|5
+B0281|The Hobbit (Volume 4)|J.R.R. Tolkien|Fantasy|A hobbit's unexpected adventure in a world of dragons and magic.|2
+B0282|The Lord of the Rings: The Fellowship of the Ring (Volume 4)|J.R.R. Tolkien|Fantasy|Epic fantasy quest to destroy a powerful ring in Middle-earth.|1
+B0283|Harry Potter and the Sorcerer's Stone (Volume 4)|J.K. Rowling|Fantasy|A young wizard discovers his magical heritage at Hogwarts School.|5
+B0284|Harry Potter and the Chamber of Secrets (Volume 4)|J.K. Rowling|Fantasy|Harry's second year at Hogwarts brings mysterious dangers.|5
+B0285|Harry Potter and the Prisoner of Azkaban (Volume 4)|J.K. Rowling|Fantasy|An escaped prisoner and dementors threaten Harry's safety.|5
+B0286|A Game of Thrones (Volume 4)|George R.R. Martin|Fantasy|Complex political intrigue and warfare in a medieval fantasy realm.|3
+B0287|The Name of the Wind (Volume 4)|Patrick Rothfuss|Fantasy|A beautiful tale of a legendary magician recounting his past.|5
+B0288|Mistborn (Volume 4)|Brandon Sanderson|Fantasy|Epic fantasy with magic systems and a protagonist seeking freedom.|4
+B0289|The Way of Kings (Volume 4)|Brandon Sanderson|Fantasy|An expansive fantasy epic with multiple POV characters and deep world-building.|4
+B0290|Eragon (Volume 4)|Christopher Paolini|Fantasy|A young farm boy discovers a dragon egg and becomes a dragon rider.|1
+B0291|Dune (Volume 4)|Frank Herbert|Science Fiction|Epic space opera about politics, religion, and control of a desert planet.|1
+B0292|The Foundation (Volume 4)|Isaac Asimov|Science Fiction|A brilliant mathematician attempts to preserve civilization through psychohistory.|5
+B0293|Brave New World (Volume 4)|Aldous Huxley|Science Fiction|A disturbing vision of a future society driven by conformity and pleasure.|5
+B0294|Neuromancer (Volume 4)|William Gibson|Science Fiction|A cyberpunk classic about a washed-up computer hacker hired for one last job.|2
+B0295|The Martian (Volume 4)|Andy Weir|Science Fiction|A stranded astronaut uses his ingenuity to survive on Mars.|2
+B0296|Ready Player One (Volume 4)|Ernest Cline|Science Fiction|A treasure hunt in a massive virtual reality world.|3
+B0297|Ender's Game (Volume 4)|Orson Scott Card|Science Fiction|A brilliant child is trained to command an alien war.|2
+B0298|Foundation's Edge (Volume 4)|Isaac Asimov|Science Fiction|Characters travel to discovers the hidden purpose of the Foundation.|4
+B0299|Snow Crash (Volume 4)|Neal Stephenson|Science Fiction|A pizza delivery driver becomes a hacker in a cyberpunk future.|5
+B0300|The Left Hand of Darkness (Volume 4)|Ursula K. Le Guin|Science Fiction|An envoy explores a planet of gender-fluid aliens.|4
+B0301|The Girl with the Dragon Tattoo (Volume 4)|Stieg Larsson|Mystery|A journalist and a hacker investigate a decades-old disappearance.|1
+B0302|The Girl Who Played with Fire (Volume 4)|Stieg Larsson|Thriller|Lisbeth Salander's dangerous past catches up with her.|1
+B0303|The Girl Who Kicked the Hornets' Nest (Volume 4)|Stieg Larsson|Thriller|The final installment of the Millennium series brings revelations.|4
+B0304|Gone Girl (Volume 4)|Gillian Flynn|Thriller|A twisted tale of marriage, lies, and murder on the anniversary of a disappearance.|1
+B0305|The Da Vinci Code (Volume 4)|Dan Brown|Mystery|A symbologist races against time to solve an ancient religious mystery.|4
+B0306|Angels & Demons (Volume 4)|Dan Brown|Thriller|A physicist and a symbologist uncover a Vatican conspiracy.|5
+B0307|The Silence of the Lambs (Volume 4)|Thomas Harris|Thriller|An FBI trainee seeks help from a brilliant cannibal psychopath.|2
+B0308|Murder on the Orient Express (Volume 4)|Agatha Christie|Mystery|Detective Hercule Poirot solves a locked-room train murder.|2
+B0309|And Then There Were None (Volume 4)|Agatha Christie|Mystery|Ten strangers are summoned to an island and killed one by one.|5
+B0310|The Hound of the Baskervilles (Volume 4)|Arthur Conan Doyle|Mystery|Sherlock Holmes investigates a supernatural curse in the moors.|4
+B0311|The Shining (Volume 4)|Stephen King|Horror|A family caretaker goes mad in an isolated haunted hotel during winter.|1
+B0312|It (Volume 4)|Stephen King|Horror|A group of childhood friends battle an ancient evil entity.|3
+B0313|The Stand (Volume 4)|Stephen King|Horror|Survivors of a apocalyptic plague struggle for power and survival.|5
+B0314|Dracula (Volume 4)|Bram Stoker|Horror|The classic vampire novel told through letters and diary entries.|2
+B0315|Poe's Complete Works (Volume 4)|Edgar Allan Poe|Horror|A collection of dark and atmospheric short stories and poems.|4
+B0316|The Exorcist (Volume 4)|William Peter Blatty|Horror|Priests battle demonic possession in a terrifying fight for a girl's soul.|1
+B0317|House of Leaves (Volume 4)|Mark Z. Danielewski|Horror|A mind-bending horror novel about a house larger on the inside.|2
+B0318|The Haunting of Hill House (Volume 4)|Shirley Jackson|Horror|A psychological gothic novel about a haunted mansion and disturbed minds.|3
+B0319|Misery (Volume 4)|Stephen King|Horror|A famous author is held captive by an obsessed fan.|3
+B0320|The Ring (Volume 4)|Koji Suzuki|Horror|A cursed videotape kills anyone who watches it within seven days.|1
+B0321|Outlander (Volume 4)|Diana Gabaldon|Romance|A time-traveling woman falls in love with a Highland warrior.|1
+B0322|The Notebook (Volume 4)|Nicholas Sparks|Romance|A touching love story spanning decades separated by class.|4
+B0323|Me Before You (Volume 4)|Jojo Moyes|Romance|A caregiver falls in love with her disabled employer.|1
+B0324|The Fault in Our Stars (Volume 4)|John Green|Romance|Two teenagers with cancer share a profound love story.|1
+B0325|A Walk to Remember (Volume 4)|Nicholas Sparks|Romance|Young love is tested by a girl's terminal illness.|4
+B0326|Bridgerton: The Duke and I (Volume 4)|Julia Quinn|Romance|A lonely noblewoman and a duke form an unexpected partnership.|4
+B0327|Pride and Prejudice and Zombies (Volume 4)|Seth Grahame-Smith|Romance|Jane Austen's classic with added zombie apocalypse.|4
+B0328|The Time Traveler's Wife (Volume 4)|Audrey Niffenegger|Romance|A man with a condition that makes him time travel loves a woman.|1
+B0329|Beautiful (Volume 4)|Christina Lauren|Romance|A musician and an artist discover passion and healing.|4
+B0330|It Ends with Us (Volume 4)|Colleen Hoover|Romance|A woman faces domestic violence in her relationship.|1
+B0331|The Adventures of Sherlock Holmes (Volume 4)|Arthur Conan Doyle|Adventure|A collection of detective stories featuring the brilliant Sherlock Holmes.|1
+B0332|Around the World in Eighty Days (Volume 4)|Jules Verne|Adventure|A wealthy man races around the globe to win a wager.|3
+B0333|Journey to the Center of the Earth (Volume 4)|Jules Verne|Adventure|Explorers discover a hidden world beneath the Earth's surface.|2
+B0334|The Count of Monte Cristo (Volume 4)|Alexandre Dumas|Adventure|A wrongly imprisoned man escapes and seeks elaborate revenge.|2
+B0335|The Three Musketeers (Volume 4)|Alexandre Dumas|Adventure|A young man joins three musketeers in swashbuckling adventures.|4
+B0336|Treasure Island (Volume 4)|Robert Louis Stevenson|Adventure|A boy joins a search for pirate treasure on a dangerous island.|2
+B0337|The Bourne Identity (Volume 4)|Robert Ludlum|Thriller|A highly trained assassin with amnesia must discover who he is.|4
+B0338|The Bourne Supremacy (Volume 4)|Robert Ludlum|Thriller|Jason Bourne goes on the run while being hunted.|4
+B0339|The Bourne Ultimatum (Volume 4)|Robert Ludlum|Thriller|The final revelation of Jason Bourne's true identity.|4
+B0340|The Hunt for Red October (Volume 4)|Tom Clancy|Thriller|A Soviet submarine captain defects to the West.|3
+B0341|All the Light We Cannot See (Volume 4)|Anthony Doerr|Historical|A blind French girl and a German boy's lives intertwine during WWII.|1
+B0342|The Book Thief (Volume 4)|Markus Zusak|Historical|A girl steals books during Nazi Germany and shares them.|3
+B0343|The Nightingale (Volume 4)|Kristin Hannah|Historical|Two sisters survive and resist during the Nazi occupation of France.|3
+B0344|Code Name Verity (Volume 4)|Elizabeth Wein|Historical|Two girls in WWII are caught in a web of espionage and secrets.|2
+B0345|The Pillars of the Earth (Volume 4)|Ken Follett|Historical|An epic spanning a century of cathedral building and family drama.|2
+B0346|Wolf Hall (Volume 4)|Hilary Mantel|Historical|A reimagining of Thomas Cromwell's rise to power in Tudor England.|5
+B0347|I, Claudius (Volume 4)|Robert Graves|Historical|The autobiography of a Roman emperor navigating political treachery.|1
+B0348|Beloved (Volume 4)|Toni Morrison|Historical|A former slave living free is haunted by her traumatic past.|4
+B0349|The Underground Railroad (Volume 4)|Colson Whitehead|Historical|An alternate history where the Underground Railroad is a real train.|4
+B0350|Pachinko (Volume 4)|Min Jin Lee|Historical|Three generations of a Korean family endure colonization and war.|3
+B0351|Educated (Volume 4)|Tara Westover|Memoir|A woman raised by survivalists escapes to get an education.|5
+B0352|Becoming (Volume 4)|Michelle Obama|Memoir|The former First Lady's journey from Chicago to the White House.|2
+B0353|I Am Malala (Volume 4)|Malala Yousafzai|Biography|A girl's fight for education rights after a Taliban attack.|1
+B0354|The Diary of Anne Frank (Volume 4)|Anne Frank|Memoir|A Jewish girl's diary during the Nazi occupation of Holland.|3
+B0355|Long Walk to Freedom (Volume 4)|Nelson Mandela|Memoir|An anti-apartheid activist's struggle and path to presidency.|5
+B0356|My Life (Volume 4)|Bill Clinton|Memoir|The 42nd president reflects on his political career and personal life.|5
+B0357|A Brief History of My Family Curse (Volume 4)|Christopher Buckley|Memoir|A humorous family memoir filled with eccentric relatives.|4
+B0358|When Breath Becomes Air (Volume 4)|Paul Kalanithi|Memoir|A neurosurgeon confronts mortality when diagnosed with terminal cancer.|1
+B0359|Born a Crime (Volume 4)|Trevor Noah|Memoir|A South African comedian's childhood during apartheid.|2
+B0360|The Girl, Interrupted (Volume 4)|Susanna Kaysen|Memoir|A woman's memoir of mental illness and psychiatric hospitalization.|4
+B0361|To Kill a Mockingbird (Volume 5)|Harper Lee|Fiction|A gripping tale of racial injustice and childhood innocence in the American South.|3
+B0362|1984 (Volume 5)|George Orwell|Fiction|A dystopian novel about totalitarianism and surveillance in a bleak future world.|5
+B0363|The Great Gatsby (Volume 5)|F. Scott Fitzgerald|Fiction|A tragic love story set in the Jazz Age of 1920s New York.|1
+B0364|Pride and Prejudice (Volume 5)|Jane Austen|Romance|A witty romance about Elizabeth Bennet and the proud Mr. Darcy.|1
+B0365|Jane Eyre (Volume 5)|Charlotte Brontë|Romance|A gothic romance of a spirited governess and her mysterious employer.|2
+B0366|Wuthering Heights (Volume 5)|Emily Brontë|Gothic|A dark tale of passionate love and revenge on the Yorkshire moors.|3
+B0367|The Catcher in the Rye (Volume 5)|J.D. Salinger|Fiction|A coming-of-age story about troubled teenager Holden Caulfield.|5
+B0368|Moby-Dick (Volume 5)|Herman Melville|Adventure|An epic tale of Captain Ahab's obsession with hunting the white whale.|1
+B0369|Frankenstein (Volume 5)|Mary Shelley|Horror|A groundbreaking gothic novel about ambition and scientific hubris.|1
+B0370|The Picture of Dorian Gray (Volume 5)|Oscar Wilde|Gothic|A philosophical novel about beauty, morality, and corruption.|3
+B0371|The Hobbit (Volume 5)|J.R.R. Tolkien|Fantasy|A hobbit's unexpected adventure in a world of dragons and magic.|5
+B0372|The Lord of the Rings: The Fellowship of the Ring (Volume 5)|J.R.R. Tolkien|Fantasy|Epic fantasy quest to destroy a powerful ring in Middle-earth.|4
+B0373|Harry Potter and the Sorcerer's Stone (Volume 5)|J.K. Rowling|Fantasy|A young wizard discovers his magical heritage at Hogwarts School.|2
+B0374|Harry Potter and the Chamber of Secrets (Volume 5)|J.K. Rowling|Fantasy|Harry's second year at Hogwarts brings mysterious dangers.|3
+B0375|Harry Potter and the Prisoner of Azkaban (Volume 5)|J.K. Rowling|Fantasy|An escaped prisoner and dementors threaten Harry's safety.|4
+B0376|A Game of Thrones (Volume 5)|George R.R. Martin|Fantasy|Complex political intrigue and warfare in a medieval fantasy realm.|5
+B0377|The Name of the Wind (Volume 5)|Patrick Rothfuss|Fantasy|A beautiful tale of a legendary magician recounting his past.|4
+B0378|Mistborn (Volume 5)|Brandon Sanderson|Fantasy|Epic fantasy with magic systems and a protagonist seeking freedom.|1
+B0379|The Way of Kings (Volume 5)|Brandon Sanderson|Fantasy|An expansive fantasy epic with multiple POV characters and deep world-building.|3
+B0380|Eragon (Volume 5)|Christopher Paolini|Fantasy|A young farm boy discovers a dragon egg and becomes a dragon rider.|1
+B0381|Dune (Volume 5)|Frank Herbert|Science Fiction|Epic space opera about politics, religion, and control of a desert planet.|2
+B0382|The Foundation (Volume 5)|Isaac Asimov|Science Fiction|A brilliant mathematician attempts to preserve civilization through psychohistory.|3
+B0383|Brave New World (Volume 5)|Aldous Huxley|Science Fiction|A disturbing vision of a future society driven by conformity and pleasure.|5
+B0384|Neuromancer (Volume 5)|William Gibson|Science Fiction|A cyberpunk classic about a washed-up computer hacker hired for one last job.|5
+B0385|The Martian (Volume 5)|Andy Weir|Science Fiction|A stranded astronaut uses his ingenuity to survive on Mars.|5
+B0386|Ready Player One (Volume 5)|Ernest Cline|Science Fiction|A treasure hunt in a massive virtual reality world.|1
+B0387|Ender's Game (Volume 5)|Orson Scott Card|Science Fiction|A brilliant child is trained to command an alien war.|4
+B0388|Foundation's Edge (Volume 5)|Isaac Asimov|Science Fiction|Characters travel to discovers the hidden purpose of the Foundation.|5
+B0389|Snow Crash (Volume 5)|Neal Stephenson|Science Fiction|A pizza delivery driver becomes a hacker in a cyberpunk future.|1
+B0390|The Left Hand of Darkness (Volume 5)|Ursula K. Le Guin|Science Fiction|An envoy explores a planet of gender-fluid aliens.|5
+B0391|The Girl with the Dragon Tattoo (Volume 5)|Stieg Larsson|Mystery|A journalist and a hacker investigate a decades-old disappearance.|3
+B0392|The Girl Who Played with Fire (Volume 5)|Stieg Larsson|Thriller|Lisbeth Salander's dangerous past catches up with her.|3
+B0393|The Girl Who Kicked the Hornets' Nest (Volume 5)|Stieg Larsson|Thriller|The final installment of the Millennium series brings revelations.|2
+B0394|Gone Girl (Volume 5)|Gillian Flynn|Thriller|A twisted tale of marriage, lies, and murder on the anniversary of a disappearance.|1
+B0395|The Da Vinci Code (Volume 5)|Dan Brown|Mystery|A symbologist races against time to solve an ancient religious mystery.|3
+B0396|Angels & Demons (Volume 5)|Dan Brown|Thriller|A physicist and a symbologist uncover a Vatican conspiracy.|2
+B0397|The Silence of the Lambs (Volume 5)|Thomas Harris|Thriller|An FBI trainee seeks help from a brilliant cannibal psychopath.|1
+B0398|Murder on the Orient Express (Volume 5)|Agatha Christie|Mystery|Detective Hercule Poirot solves a locked-room train murder.|5
+B0399|And Then There Were None (Volume 5)|Agatha Christie|Mystery|Ten strangers are summoned to an island and killed one by one.|1
+B0400|The Hound of the Baskervilles (Volume 5)|Arthur Conan Doyle|Mystery|Sherlock Holmes investigates a supernatural curse in the moors.|1
+B0401|The Shining (Volume 5)|Stephen King|Horror|A family caretaker goes mad in an isolated haunted hotel during winter.|5
+B0402|It (Volume 5)|Stephen King|Horror|A group of childhood friends battle an ancient evil entity.|4
+B0403|The Stand (Volume 5)|Stephen King|Horror|Survivors of a apocalyptic plague struggle for power and survival.|3
+B0404|Dracula (Volume 5)|Bram Stoker|Horror|The classic vampire novel told through letters and diary entries.|2
+B0405|Poe's Complete Works (Volume 5)|Edgar Allan Poe|Horror|A collection of dark and atmospheric short stories and poems.|2
+B0406|The Exorcist (Volume 5)|William Peter Blatty|Horror|Priests battle demonic possession in a terrifying fight for a girl's soul.|3
+B0407|House of Leaves (Volume 5)|Mark Z. Danielewski|Horror|A mind-bending horror novel about a house larger on the inside.|2
+B0408|The Haunting of Hill House (Volume 5)|Shirley Jackson|Horror|A psychological gothic novel about a haunted mansion and disturbed minds.|1
+B0409|Misery (Volume 5)|Stephen King|Horror|A famous author is held captive by an obsessed fan.|3
+B0410|The Ring (Volume 5)|Koji Suzuki|Horror|A cursed videotape kills anyone who watches it within seven days.|2
+B0411|Outlander (Volume 5)|Diana Gabaldon|Romance|A time-traveling woman falls in love with a Highland warrior.|2
+B0412|The Notebook (Volume 5)|Nicholas Sparks|Romance|A touching love story spanning decades separated by class.|4
+B0413|Me Before You (Volume 5)|Jojo Moyes|Romance|A caregiver falls in love with her disabled employer.|5
+B0414|The Fault in Our Stars (Volume 5)|John Green|Romance|Two teenagers with cancer share a profound love story.|3
+B0415|A Walk to Remember (Volume 5)|Nicholas Sparks|Romance|Young love is tested by a girl's terminal illness.|4
+B0416|Bridgerton: The Duke and I (Volume 5)|Julia Quinn|Romance|A lonely noblewoman and a duke form an unexpected partnership.|2
+B0417|Pride and Prejudice and Zombies (Volume 5)|Seth Grahame-Smith|Romance|Jane Austen's classic with added zombie apocalypse.|1
+B0418|The Time Traveler's Wife (Volume 5)|Audrey Niffenegger|Romance|A man with a condition that makes him time travel loves a woman.|5
+B0419|Beautiful (Volume 5)|Christina Lauren|Romance|A musician and an artist discover passion and healing.|5
+B0420|It Ends with Us (Volume 5)|Colleen Hoover|Romance|A woman faces domestic violence in her relationship.|3
+B0421|The Adventures of Sherlock Holmes (Volume 5)|Arthur Conan Doyle|Adventure|A collection of detective stories featuring the brilliant Sherlock Holmes.|4
+B0422|Around the World in Eighty Days (Volume 5)|Jules Verne|Adventure|A wealthy man races around the globe to win a wager.|4
+B0423|Journey to the Center of the Earth (Volume 5)|Jules Verne|Adventure|Explorers discover a hidden world beneath the Earth's surface.|5
+B0424|The Count of Monte Cristo (Volume 5)|Alexandre Dumas|Adventure|A wrongly imprisoned man escapes and seeks elaborate revenge.|2
+B0425|The Three Musketeers (Volume 5)|Alexandre Dumas|Adventure|A young man joins three musketeers in swashbuckling adventures.|1
+B0426|Treasure Island (Volume 5)|Robert Louis Stevenson|Adventure|A boy joins a search for pirate treasure on a dangerous island.|3
+B0427|The Bourne Identity (Volume 5)|Robert Ludlum|Thriller|A highly trained assassin with amnesia must discover who he is.|2
+B0428|The Bourne Supremacy (Volume 5)|Robert Ludlum|Thriller|Jason Bourne goes on the run while being hunted.|5
+B0429|The Bourne Ultimatum (Volume 5)|Robert Ludlum|Thriller|The final revelation of Jason Bourne's true identity.|5
+B0430|The Hunt for Red October (Volume 5)|Tom Clancy|Thriller|A Soviet submarine captain defects to the West.|2
+B0431|All the Light We Cannot See (Volume 5)|Anthony Doerr|Historical|A blind French girl and a German boy's lives intertwine during WWII.|5
+B0432|The Book Thief (Volume 5)|Markus Zusak|Historical|A girl steals books during Nazi Germany and shares them.|4
+B0433|The Nightingale (Volume 5)|Kristin Hannah|Historical|Two sisters survive and resist during the Nazi occupation of France.|5
+B0434|Code Name Verity (Volume 5)|Elizabeth Wein|Historical|Two girls in WWII are caught in a web of espionage and secrets.|2
+B0435|The Pillars of the Earth (Volume 5)|Ken Follett|Historical|An epic spanning a century of cathedral building and family drama.|2
+B0436|Wolf Hall (Volume 5)|Hilary Mantel|Historical|A reimagining of Thomas Cromwell's rise to power in Tudor England.|5
+B0437|I, Claudius (Volume 5)|Robert Graves|Historical|The autobiography of a Roman emperor navigating political treachery.|3
+B0438|Beloved (Volume 5)|Toni Morrison|Historical|A former slave living free is haunted by her traumatic past.|1
+B0439|The Underground Railroad (Volume 5)|Colson Whitehead|Historical|An alternate history where the Underground Railroad is a real train.|1
+B0440|Pachinko (Volume 5)|Min Jin Lee|Historical|Three generations of a Korean family endure colonization and war.|2
+B0441|Educated (Volume 5)|Tara Westover|Memoir|A woman raised by survivalists escapes to get an education.|2
+B0442|Becoming (Volume 5)|Michelle Obama|Memoir|The former First Lady's journey from Chicago to the White House.|1
+B0443|I Am Malala (Volume 5)|Malala Yousafzai|Biography|A girl's fight for education rights after a Taliban attack.|3
+B0444|The Diary of Anne Frank (Volume 5)|Anne Frank|Memoir|A Jewish girl's diary during the Nazi occupation of Holland.|4
+B0445|Long Walk to Freedom (Volume 5)|Nelson Mandela|Memoir|An anti-apartheid activist's struggle and path to presidency.|1
+B0446|My Life (Volume 5)|Bill Clinton|Memoir|The 42nd president reflects on his political career and personal life.|4
+B0447|A Brief History of My Family Curse (Volume 5)|Christopher Buckley|Memoir|A humorous family memoir filled with eccentric relatives.|1
+B0448|When Breath Becomes Air (Volume 5)|Paul Kalanithi|Memoir|A neurosurgeon confronts mortality when diagnosed with terminal cancer.|3
+B0449|Born a Crime (Volume 5)|Trevor Noah|Memoir|A South African comedian's childhood during apartheid.|2
+B0450|The Girl, Interrupted (Volume 5)|Susanna Kaysen|Memoir|A woman's memoir of mental illness and psychiatric hospitalization.|5
+B0451|To Kill a Mockingbird (Volume 6)|Harper Lee|Fiction|A gripping tale of racial injustice and childhood innocence in the American South.|2
+B0452|1984 (Volume 6)|George Orwell|Fiction|A dystopian novel about totalitarianism and surveillance in a bleak future world.|1
+B0453|The Great Gatsby (Volume 6)|F. Scott Fitzgerald|Fiction|A tragic love story set in the Jazz Age of 1920s New York.|5
+B0454|Pride and Prejudice (Volume 6)|Jane Austen|Romance|A witty romance about Elizabeth Bennet and the proud Mr. Darcy.|4
+B0455|Jane Eyre (Volume 6)|Charlotte Brontë|Romance|A gothic romance of a spirited governess and her mysterious employer.|2
+B0456|Wuthering Heights (Volume 6)|Emily Brontë|Gothic|A dark tale of passionate love and revenge on the Yorkshire moors.|5
+B0457|The Catcher in the Rye (Volume 6)|J.D. Salinger|Fiction|A coming-of-age story about troubled teenager Holden Caulfield.|4
+B0458|Moby-Dick (Volume 6)|Herman Melville|Adventure|An epic tale of Captain Ahab's obsession with hunting the white whale.|1
+B0459|Frankenstein (Volume 6)|Mary Shelley|Horror|A groundbreaking gothic novel about ambition and scientific hubris.|4
+B0460|The Picture of Dorian Gray (Volume 6)|Oscar Wilde|Gothic|A philosophical novel about beauty, morality, and corruption.|4
+B0461|The Hobbit (Volume 6)|J.R.R. Tolkien|Fantasy|A hobbit's unexpected adventure in a world of dragons and magic.|4
+B0462|The Lord of the Rings: The Fellowship of the Ring (Volume 6)|J.R.R. Tolkien|Fantasy|Epic fantasy quest to destroy a powerful ring in Middle-earth.|1
+B0463|Harry Potter and the Sorcerer's Stone (Volume 6)|J.K. Rowling|Fantasy|A young wizard discovers his magical heritage at Hogwarts School.|2
+B0464|Harry Potter and the Chamber of Secrets (Volume 6)|J.K. Rowling|Fantasy|Harry's second year at Hogwarts brings mysterious dangers.|1
+B0465|Harry Potter and the Prisoner of Azkaban (Volume 6)|J.K. Rowling|Fantasy|An escaped prisoner and dementors threaten Harry's safety.|2
+B0466|A Game of Thrones (Volume 6)|George R.R. Martin|Fantasy|Complex political intrigue and warfare in a medieval fantasy realm.|2
+B0467|The Name of the Wind (Volume 6)|Patrick Rothfuss|Fantasy|A beautiful tale of a legendary magician recounting his past.|3
+B0468|Mistborn (Volume 6)|Brandon Sanderson|Fantasy|Epic fantasy with magic systems and a protagonist seeking freedom.|2
+B0469|The Way of Kings (Volume 6)|Brandon Sanderson|Fantasy|An expansive fantasy epic with multiple POV characters and deep world-building.|2
+B0470|Eragon (Volume 6)|Christopher Paolini|Fantasy|A young farm boy discovers a dragon egg and becomes a dragon rider.|1
+B0471|Dune (Volume 6)|Frank Herbert|Science Fiction|Epic space opera about politics, religion, and control of a desert planet.|5
+B0472|The Foundation (Volume 6)|Isaac Asimov|Science Fiction|A brilliant mathematician attempts to preserve civilization through psychohistory.|4
+B0473|Brave New World (Volume 6)|Aldous Huxley|Science Fiction|A disturbing vision of a future society driven by conformity and pleasure.|4
+B0474|Neuromancer (Volume 6)|William Gibson|Science Fiction|A cyberpunk classic about a washed-up computer hacker hired for one last job.|4
+B0475|The Martian (Volume 6)|Andy Weir|Science Fiction|A stranded astronaut uses his ingenuity to survive on Mars.|5
+B0476|Ready Player One (Volume 6)|Ernest Cline|Science Fiction|A treasure hunt in a massive virtual reality world.|2
+B0477|Ender's Game (Volume 6)|Orson Scott Card|Science Fiction|A brilliant child is trained to command an alien war.|1
+B0478|Foundation's Edge (Volume 6)|Isaac Asimov|Science Fiction|Characters travel to discovers the hidden purpose of the Foundation.|2
+B0479|Snow Crash (Volume 6)|Neal Stephenson|Science Fiction|A pizza delivery driver becomes a hacker in a cyberpunk future.|2
+B0480|The Left Hand of Darkness (Volume 6)|Ursula K. Le Guin|Science Fiction|An envoy explores a planet of gender-fluid aliens.|3
+B0481|The Girl with the Dragon Tattoo (Volume 6)|Stieg Larsson|Mystery|A journalist and a hacker investigate a decades-old disappearance.|4
+B0482|The Girl Who Played with Fire (Volume 6)|Stieg Larsson|Thriller|Lisbeth Salander's dangerous past catches up with her.|5
+B0483|The Girl Who Kicked the Hornets' Nest (Volume 6)|Stieg Larsson|Thriller|The final installment of the Millennium series brings revelations.|4
+B0484|Gone Girl (Volume 6)|Gillian Flynn|Thriller|A twisted tale of marriage, lies, and murder on the anniversary of a disappearance.|2
+B0485|The Da Vinci Code (Volume 6)|Dan Brown|Mystery|A symbologist races against time to solve an ancient religious mystery.|4
+B0486|Angels & Demons (Volume 6)|Dan Brown|Thriller|A physicist and a symbologist uncover a Vatican conspiracy.|2
+B0487|The Silence of the Lambs (Volume 6)|Thomas Harris|Thriller|An FBI trainee seeks help from a brilliant cannibal psychopath.|3
+B0488|Murder on the Orient Express (Volume 6)|Agatha Christie|Mystery|Detective Hercule Poirot solves a locked-room train murder.|5
+B0489|And Then There Were None (Volume 6)|Agatha Christie|Mystery|Ten strangers are summoned to an island and killed one by one.|5
+B0490|The Hound of the Baskervilles (Volume 6)|Arthur Conan Doyle|Mystery|Sherlock Holmes investigates a supernatural curse in the moors.|1
+B0491|The Shining (Volume 6)|Stephen King|Horror|A family caretaker goes mad in an isolated haunted hotel during winter.|2
+B0492|It (Volume 6)|Stephen King|Horror|A group of childhood friends battle an ancient evil entity.|3
+B0493|The Stand (Volume 6)|Stephen King|Horror|Survivors of a apocalyptic plague struggle for power and survival.|2
+B0494|Dracula (Volume 6)|Bram Stoker|Horror|The classic vampire novel told through letters and diary entries.|3
+B0495|Poe's Complete Works (Volume 6)|Edgar Allan Poe|Horror|A collection of dark and atmospheric short stories and poems.|3
+B0496|The Exorcist (Volume 6)|William Peter Blatty|Horror|Priests battle demonic possession in a terrifying fight for a girl's soul.|2
+B0497|House of Leaves (Volume 6)|Mark Z. Danielewski|Horror|A mind-bending horror novel about a house larger on the inside.|3
+B0498|The Haunting of Hill House (Volume 6)|Shirley Jackson|Horror|A psychological gothic novel about a haunted mansion and disturbed minds.|1
+B0499|Misery (Volume 6)|Stephen King|Horror|A famous author is held captive by an obsessed fan.|2
+B0500|The Ring (Volume 6)|Koji Suzuki|Horror|A cursed videotape kills anyone who watches it within seven days.|4
+B0501|Outlander (Volume 6)|Diana Gabaldon|Romance|A time-traveling woman falls in love with a Highland warrior.|2
+B0502|The Notebook (Volume 6)|Nicholas Sparks|Romance|A touching love story spanning decades separated by class.|3
+B0503|Me Before You (Volume 6)|Jojo Moyes|Romance|A caregiver falls in love with her disabled employer.|5
+B0504|The Fault in Our Stars (Volume 6)|John Green|Romance|Two teenagers with cancer share a profound love story.|3
+B0505|A Walk to Remember (Volume 6)|Nicholas Sparks|Romance|Young love is tested by a girl's terminal illness.|3
+B0506|Bridgerton: The Duke and I (Volume 6)|Julia Quinn|Romance|A lonely noblewoman and a duke form an unexpected partnership.|5
+B0507|Pride and Prejudice and Zombies (Volume 6)|Seth Grahame-Smith|Romance|Jane Austen's classic with added zombie apocalypse.|3
+B0508|The Time Traveler's Wife (Volume 6)|Audrey Niffenegger|Romance|A man with a condition that makes him time travel loves a woman.|4
+B0509|Beautiful (Volume 6)|Christina Lauren|Romance|A musician and an artist discover passion and healing.|5
+B0510|It Ends with Us (Volume 6)|Colleen Hoover|Romance|A woman faces domestic violence in her relationship.|2
+B0511|The Adventures of Sherlock Holmes (Volume 6)|Arthur Conan Doyle|Adventure|A collection of detective stories featuring the brilliant Sherlock Holmes.|1
+B0512|Around the World in Eighty Days (Volume 6)|Jules Verne|Adventure|A wealthy man races around the globe to win a wager.|4
+B0513|Journey to the Center of the Earth (Volume 6)|Jules Verne|Adventure|Explorers discover a hidden world beneath the Earth's surface.|2
+B0514|The Count of Monte Cristo (Volume 6)|Alexandre Dumas|Adventure|A wrongly imprisoned man escapes and seeks elaborate revenge.|2
+B0515|The Three Musketeers (Volume 6)|Alexandre Dumas|Adventure|A young man joins three musketeers in swashbuckling adventures.|1
+B0516|Treasure Island (Volume 6)|Robert Louis Stevenson|Adventure|A boy joins a search for pirate treasure on a dangerous island.|4
+B0517|The Bourne Identity (Volume 6)|Robert Ludlum|Thriller|A highly trained assassin with amnesia must discover who he is.|1
+B0518|The Bourne Supremacy (Volume 6)|Robert Ludlum|Thriller|Jason Bourne goes on the run while being hunted.|1
+B0519|The Bourne Ultimatum (Volume 6)|Robert Ludlum|Thriller|The final revelation of Jason Bourne's true identity.|4
+B0520|The Hunt for Red October (Volume 6)|Tom Clancy|Thriller|A Soviet submarine captain defects to the West.|5
+B0521|All the Light We Cannot See (Volume 6)|Anthony Doerr|Historical|A blind French girl and a German boy's lives intertwine during WWII.|4
+B0522|The Book Thief (Volume 6)|Markus Zusak|Historical|A girl steals books during Nazi Germany and shares them.|3
+B0523|The Nightingale (Volume 6)|Kristin Hannah|Historical|Two sisters survive and resist during the Nazi occupation of France.|1
+B0524|Code Name Verity (Volume 6)|Elizabeth Wein|Historical|Two girls in WWII are caught in a web of espionage and secrets.|4
+B0525|The Pillars of the Earth (Volume 6)|Ken Follett|Historical|An epic spanning a century of cathedral building and family drama.|2
+B0526|Wolf Hall (Volume 6)|Hilary Mantel|Historical|A reimagining of Thomas Cromwell's rise to power in Tudor England.|4
+B0527|I, Claudius (Volume 6)|Robert Graves|Historical|The autobiography of a Roman emperor navigating political treachery.|4
+B0528|Beloved (Volume 6)|Toni Morrison|Historical|A former slave living free is haunted by her traumatic past.|2
+B0529|The Underground Railroad (Volume 6)|Colson Whitehead|Historical|An alternate history where the Underground Railroad is a real train.|3
+B0530|Pachinko (Volume 6)|Min Jin Lee|Historical|Three generations of a Korean family endure colonization and war.|5
+B0531|Educated (Volume 6)|Tara Westover|Memoir|A woman raised by survivalists escapes to get an education.|1
+B0532|Becoming (Volume 6)|Michelle Obama|Memoir|The former First Lady's journey from Chicago to the White House.|1
+B0533|I Am Malala (Volume 6)|Malala Yousafzai|Biography|A girl's fight for education rights after a Taliban attack.|1
+B0534|The Diary of Anne Frank (Volume 6)|Anne Frank|Memoir|A Jewish girl's diary during the Nazi occupation of Holland.|3
+B0535|Long Walk to Freedom (Volume 6)|Nelson Mandela|Memoir|An anti-apartheid activist's struggle and path to presidency.|5
+B0536|My Life (Volume 6)|Bill Clinton|Memoir|The 42nd president reflects on his political career and personal life.|1
+B0537|A Brief History of My Family Curse (Volume 6)|Christopher Buckley|Memoir|A humorous family memoir filled with eccentric relatives.|4
+B0538|When Breath Becomes Air (Volume 6)|Paul Kalanithi|Memoir|A neurosurgeon confronts mortality when diagnosed with terminal cancer.|1
+B0539|Born a Crime (Volume 6)|Trevor Noah|Memoir|A South African comedian's childhood during apartheid.|5
+B0540|The Girl, Interrupted (Volume 6)|Susanna Kaysen|Memoir|A woman's memoir of mental illness and psychiatric hospitalization.|4
+B0541|To Kill a Mockingbird (Volume 7)|Harper Lee|Fiction|A gripping tale of racial injustice and childhood innocence in the American South.|3
+B0542|1984 (Volume 7)|George Orwell|Fiction|A dystopian novel about totalitarianism and surveillance in a bleak future world.|3
+B0543|The Great Gatsby (Volume 7)|F. Scott Fitzgerald|Fiction|A tragic love story set in the Jazz Age of 1920s New York.|1
+B0544|Pride and Prejudice (Volume 7)|Jane Austen|Romance|A witty romance about Elizabeth Bennet and the proud Mr. Darcy.|2
+B0545|Jane Eyre (Volume 7)|Charlotte Brontë|Romance|A gothic romance of a spirited governess and her mysterious employer.|5
+B0546|Wuthering Heights (Volume 7)|Emily Brontë|Gothic|A dark tale of passionate love and revenge on the Yorkshire moors.|3
+B0547|The Catcher in the Rye (Volume 7)|J.D. Salinger|Fiction|A coming-of-age story about troubled teenager Holden Caulfield.|4
+B0548|Moby-Dick (Volume 7)|Herman Melville|Adventure|An epic tale of Captain Ahab's obsession with hunting the white whale.|2
+B0549|Frankenstein (Volume 7)|Mary Shelley|Horror|A groundbreaking gothic novel about ambition and scientific hubris.|5
+B0550|The Picture of Dorian Gray (Volume 7)|Oscar Wilde|Gothic|A philosophical novel about beauty, morality, and corruption.|4
+B0551|The Hobbit (Volume 7)|J.R.R. Tolkien|Fantasy|A hobbit's unexpected adventure in a world of dragons and magic.|1
+B0552|The Lord of the Rings: The Fellowship of the Ring (Volume 7)|J.R.R. Tolkien|Fantasy|Epic fantasy quest to destroy a powerful ring in Middle-earth.|1
+B0553|Harry Potter and the Sorcerer's Stone (Volume 7)|J.K. Rowling|Fantasy|A young wizard discovers his magical heritage at Hogwarts School.|3
+B0554|Harry Potter and the Chamber of Secrets (Volume 7)|J.K. Rowling|Fantasy|Harry's second year at Hogwarts brings mysterious dangers.|1
+B0555|Harry Potter and the Prisoner of Azkaban (Volume 7)|J.K. Rowling|Fantasy|An escaped prisoner and dementors threaten Harry's safety.|3
+B0556|A Game of Thrones (Volume 7)|George R.R. Martin|Fantasy|Complex political intrigue and warfare in a medieval fantasy realm.|1
+B0557|The Name of the Wind (Volume 7)|Patrick Rothfuss|Fantasy|A beautiful tale of a legendary magician recounting his past.|3
+B0558|Mistborn (Volume 7)|Brandon Sanderson|Fantasy|Epic fantasy with magic systems and a protagonist seeking freedom.|4
+B0559|The Way of Kings (Volume 7)|Brandon Sanderson|Fantasy|An expansive fantasy epic with multiple POV characters and deep world-building.|4
+B0560|Eragon (Volume 7)|Christopher Paolini|Fantasy|A young farm boy discovers a dragon egg and becomes a dragon rider.|5
+B0561|Dune (Volume 7)|Frank Herbert|Science Fiction|Epic space opera about politics, religion, and control of a desert planet.|2
+B0562|The Foundation (Volume 7)|Isaac Asimov|Science Fiction|A brilliant mathematician attempts to preserve civilization through psychohistory.|3
+B0563|Brave New World (Volume 7)|Aldous Huxley|Science Fiction|A disturbing vision of a future society driven by conformity and pleasure.|5
+B0564|Neuromancer (Volume 7)|William Gibson|Science Fiction|A cyberpunk classic about a washed-up computer hacker hired for one last job.|1
+B0565|The Martian (Volume 7)|Andy Weir|Science Fiction|A stranded astronaut uses his ingenuity to survive on Mars.|5
+B0566|Ready Player One (Volume 7)|Ernest Cline|Science Fiction|A treasure hunt in a massive virtual reality world.|4
+B0567|Ender's Game (Volume 7)|Orson Scott Card|Science Fiction|A brilliant child is trained to command an alien war.|2
+B0568|Foundation's Edge (Volume 7)|Isaac Asimov|Science Fiction|Characters travel to discovers the hidden purpose of the Foundation.|5
+B0569|Snow Crash (Volume 7)|Neal Stephenson|Science Fiction|A pizza delivery driver becomes a hacker in a cyberpunk future.|1
+B0570|The Left Hand of Darkness (Volume 7)|Ursula K. Le Guin|Science Fiction|An envoy explores a planet of gender-fluid aliens.|1
+B0571|The Girl with the Dragon Tattoo (Volume 7)|Stieg Larsson|Mystery|A journalist and a hacker investigate a decades-old disappearance.|4
+B0572|The Girl Who Played with Fire (Volume 7)|Stieg Larsson|Thriller|Lisbeth Salander's dangerous past catches up with her.|1
+B0573|The Girl Who Kicked the Hornets' Nest (Volume 7)|Stieg Larsson|Thriller|The final installment of the Millennium series brings revelations.|4
+B0574|Gone Girl (Volume 7)|Gillian Flynn|Thriller|A twisted tale of marriage, lies, and murder on the anniversary of a disappearance.|1
+B0575|The Da Vinci Code (Volume 7)|Dan Brown|Mystery|A symbologist races against time to solve an ancient religious mystery.|3
+B0576|Angels & Demons (Volume 7)|Dan Brown|Thriller|A physicist and a symbologist uncover a Vatican conspiracy.|4
+B0577|The Silence of the Lambs (Volume 7)|Thomas Harris|Thriller|An FBI trainee seeks help from a brilliant cannibal psychopath.|1
+B0578|Murder on the Orient Express (Volume 7)|Agatha Christie|Mystery|Detective Hercule Poirot solves a locked-room train murder.|2
+B0579|And Then There Were None (Volume 7)|Agatha Christie|Mystery|Ten strangers are summoned to an island and killed one by one.|5
+B0580|The Hound of the Baskervilles (Volume 7)|Arthur Conan Doyle|Mystery|Sherlock Holmes investigates a supernatural curse in the moors.|1
+B0581|The Shining (Volume 7)|Stephen King|Horror|A family caretaker goes mad in an isolated haunted hotel during winter.|5
+B0582|It (Volume 7)|Stephen King|Horror|A group of childhood friends battle an ancient evil entity.|2
+B0583|The Stand (Volume 7)|Stephen King|Horror|Survivors of a apocalyptic plague struggle for power and survival.|4
+B0584|Dracula (Volume 7)|Bram Stoker|Horror|The classic vampire novel told through letters and diary entries.|3
+B0585|Poe's Complete Works (Volume 7)|Edgar Allan Poe|Horror|A collection of dark and atmospheric short stories and poems.|2
+B0586|The Exorcist (Volume 7)|William Peter Blatty|Horror|Priests battle demonic possession in a terrifying fight for a girl's soul.|1
+B0587|House of Leaves (Volume 7)|Mark Z. Danielewski|Horror|A mind-bending horror novel about a house larger on the inside.|1
+B0588|The Haunting of Hill House (Volume 7)|Shirley Jackson|Horror|A psychological gothic novel about a haunted mansion and disturbed minds.|4
+B0589|Misery (Volume 7)|Stephen King|Horror|A famous author is held captive by an obsessed fan.|1
+B0590|The Ring (Volume 7)|Koji Suzuki|Horror|A cursed videotape kills anyone who watches it within seven days.|5
+B0591|Outlander (Volume 7)|Diana Gabaldon|Romance|A time-traveling woman falls in love with a Highland warrior.|4
+B0592|The Notebook (Volume 7)|Nicholas Sparks|Romance|A touching love story spanning decades separated by class.|1
+B0593|Me Before You (Volume 7)|Jojo Moyes|Romance|A caregiver falls in love with her disabled employer.|5
+B0594|The Fault in Our Stars (Volume 7)|John Green|Romance|Two teenagers with cancer share a profound love story.|1
+B0595|A Walk to Remember (Volume 7)|Nicholas Sparks|Romance|Young love is tested by a girl's terminal illness.|3
+B0596|Bridgerton: The Duke and I (Volume 7)|Julia Quinn|Romance|A lonely noblewoman and a duke form an unexpected partnership.|1
+B0597|Pride and Prejudice and Zombies (Volume 7)|Seth Grahame-Smith|Romance|Jane Austen's classic with added zombie apocalypse.|4
+B0598|The Time Traveler's Wife (Volume 7)|Audrey Niffenegger|Romance|A man with a condition that makes him time travel loves a woman.|2
+B0599|Beautiful (Volume 7)|Christina Lauren|Romance|A musician and an artist discover passion and healing.|4
+B0600|It Ends with Us (Volume 7)|Colleen Hoover|Romance|A woman faces domestic violence in her relationship.|4
+B0601|The Adventures of Sherlock Holmes (Volume 7)|Arthur Conan Doyle|Adventure|A collection of detective stories featuring the brilliant Sherlock Holmes.|1
+B0602|Around the World in Eighty Days (Volume 7)|Jules Verne|Adventure|A wealthy man races around the globe to win a wager.|2
+B0603|Journey to the Center of the Earth (Volume 7)|Jules Verne|Adventure|Explorers discover a hidden world beneath the Earth's surface.|5
+B0604|The Count of Monte Cristo (Volume 7)|Alexandre Dumas|Adventure|A wrongly imprisoned man escapes and seeks elaborate revenge.|3
+B0605|The Three Musketeers (Volume 7)|Alexandre Dumas|Adventure|A young man joins three musketeers in swashbuckling adventures.|4
+B0606|Treasure Island (Volume 7)|Robert Louis Stevenson|Adventure|A boy joins a search for pirate treasure on a dangerous island.|2
+B0607|The Bourne Identity (Volume 7)|Robert Ludlum|Thriller|A highly trained assassin with amnesia must discover who he is.|3
+B0608|The Bourne Supremacy (Volume 7)|Robert Ludlum|Thriller|Jason Bourne goes on the run while being hunted.|4
+B0609|The Bourne Ultimatum (Volume 7)|Robert Ludlum|Thriller|The final revelation of Jason Bourne's true identity.|2
+B0610|The Hunt for Red October (Volume 7)|Tom Clancy|Thriller|A Soviet submarine captain defects to the West.|1
+B0611|All the Light We Cannot See (Volume 7)|Anthony Doerr|Historical|A blind French girl and a German boy's lives intertwine during WWII.|5
+B0612|The Book Thief (Volume 7)|Markus Zusak|Historical|A girl steals books during Nazi Germany and shares them.|4
+B0613|The Nightingale (Volume 7)|Kristin Hannah|Historical|Two sisters survive and resist during the Nazi occupation of France.|4
+B0614|Code Name Verity (Volume 7)|Elizabeth Wein|Historical|Two girls in WWII are caught in a web of espionage and secrets.|3
+B0615|The Pillars of the Earth (Volume 7)|Ken Follett|Historical|An epic spanning a century of cathedral building and family drama.|3
+B0616|Wolf Hall (Volume 7)|Hilary Mantel|Historical|A reimagining of Thomas Cromwell's rise to power in Tudor England.|3
+B0617|I, Claudius (Volume 7)|Robert Graves|Historical|The autobiography of a Roman emperor navigating political treachery.|2
+B0618|Beloved (Volume 7)|Toni Morrison|Historical|A former slave living free is haunted by her traumatic past.|2
+B0619|The Underground Railroad (Volume 7)|Colson Whitehead|Historical|An alternate history where the Underground Railroad is a real train.|1
+B0620|Pachinko (Volume 7)|Min Jin Lee|Historical|Three generations of a Korean family endure colonization and war.|1
+B0621|Educated (Volume 7)|Tara Westover|Memoir|A woman raised by survivalists escapes to get an education.|2
+B0622|Becoming (Volume 7)|Michelle Obama|Memoir|The former First Lady's journey from Chicago to the White House.|2
+B0623|I Am Malala (Volume 7)|Malala Yousafzai|Biography|A girl's fight for education rights after a Taliban attack.|3
+B0624|The Diary of Anne Frank (Volume 7)|Anne Frank|Memoir|A Jewish girl's diary during the Nazi occupation of Holland.|1
+B0625|Long Walk to Freedom (Volume 7)|Nelson Mandela|Memoir|An anti-apartheid activist's struggle and path to presidency.|1
+B0626|My Life (Volume 7)|Bill Clinton|Memoir|The 42nd president reflects on his political career and personal life.|2
+B0627|A Brief History of My Family Curse (Volume 7)|Christopher Buckley|Memoir|A humorous family memoir filled with eccentric relatives.|4
+B0628|When Breath Becomes Air (Volume 7)|Paul Kalanithi|Memoir|A neurosurgeon confronts mortality when diagnosed with terminal cancer.|2
+B0629|Born a Crime (Volume 7)|Trevor Noah|Memoir|A South African comedian's childhood during apartheid.|2
+B0630|The Girl, Interrupted (Volume 7)|Susanna Kaysen|Memoir|A woman's memoir of mental illness and psychiatric hospitalization.|5
+B0631|To Kill a Mockingbird (Volume 8)|Harper Lee|Fiction|A gripping tale of racial injustice and childhood innocence in the American South.|3
+B0632|1984 (Volume 8)|George Orwell|Fiction|A dystopian novel about totalitarianism and surveillance in a bleak future world.|4
+B0633|The Great Gatsby (Volume 8)|F. Scott Fitzgerald|Fiction|A tragic love story set in the Jazz Age of 1920s New York.|3
+B0634|Pride and Prejudice (Volume 8)|Jane Austen|Romance|A witty romance about Elizabeth Bennet and the proud Mr. Darcy.|3
+B0635|Jane Eyre (Volume 8)|Charlotte Brontë|Romance|A gothic romance of a spirited governess and her mysterious employer.|1
+B0636|Wuthering Heights (Volume 8)|Emily Brontë|Gothic|A dark tale of passionate love and revenge on the Yorkshire moors.|3
+B0637|The Catcher in the Rye (Volume 8)|J.D. Salinger|Fiction|A coming-of-age story about troubled teenager Holden Caulfield.|4
+B0638|Moby-Dick (Volume 8)|Herman Melville|Adventure|An epic tale of Captain Ahab's obsession with hunting the white whale.|5
+B0639|Frankenstein (Volume 8)|Mary Shelley|Horror|A groundbreaking gothic novel about ambition and scientific hubris.|1
+B0640|The Picture of Dorian Gray (Volume 8)|Oscar Wilde|Gothic|A philosophical novel about beauty, morality, and corruption.|4
+B0641|The Hobbit (Volume 8)|J.R.R. Tolkien|Fantasy|A hobbit's unexpected adventure in a world of dragons and magic.|4
+B0642|The Lord of the Rings: The Fellowship of the Ring (Volume 8)|J.R.R. Tolkien|Fantasy|Epic fantasy quest to destroy a powerful ring in Middle-earth.|3
+B0643|Harry Potter and the Sorcerer's Stone (Volume 8)|J.K. Rowling|Fantasy|A young wizard discovers his magical heritage at Hogwarts School.|5
+B0644|Harry Potter and the Chamber of Secrets (Volume 8)|J.K. Rowling|Fantasy|Harry's second year at Hogwarts brings mysterious dangers.|5
+B0645|Harry Potter and the Prisoner of Azkaban (Volume 8)|J.K. Rowling|Fantasy|An escaped prisoner and dementors threaten Harry's safety.|4
+B0646|A Game of Thrones (Volume 8)|George R.R. Martin|Fantasy|Complex political intrigue and warfare in a medieval fantasy realm.|5
+B0647|The Name of the Wind (Volume 8)|Patrick Rothfuss|Fantasy|A beautiful tale of a legendary magician recounting his past.|2
+B0648|Mistborn (Volume 8)|Brandon Sanderson|Fantasy|Epic fantasy with magic systems and a protagonist seeking freedom.|5
+B0649|The Way of Kings (Volume 8)|Brandon Sanderson|Fantasy|An expansive fantasy epic with multiple POV characters and deep world-building.|2
+B0650|Eragon (Volume 8)|Christopher Paolini|Fantasy|A young farm boy discovers a dragon egg and becomes a dragon rider.|5
+B0651|Dune (Volume 8)|Frank Herbert|Science Fiction|Epic space opera about politics, religion, and control of a desert planet.|4
+B0652|The Foundation (Volume 8)|Isaac Asimov|Science Fiction|A brilliant mathematician attempts to preserve civilization through psychohistory.|2
+B0653|Brave New World (Volume 8)|Aldous Huxley|Science Fiction|A disturbing vision of a future society driven by conformity and pleasure.|3
+B0654|Neuromancer (Volume 8)|William Gibson|Science Fiction|A cyberpunk classic about a washed-up computer hacker hired for one last job.|3
+B0655|The Martian (Volume 8)|Andy Weir|Science Fiction|A stranded astronaut uses his ingenuity to survive on Mars.|5
+B0656|Ready Player One (Volume 8)|Ernest Cline|Science Fiction|A treasure hunt in a massive virtual reality world.|3
+B0657|Ender's Game (Volume 8)|Orson Scott Card|Science Fiction|A brilliant child is trained to command an alien war.|4
+B0658|Foundation's Edge (Volume 8)|Isaac Asimov|Science Fiction|Characters travel to discovers the hidden purpose of the Foundation.|3
+B0659|Snow Crash (Volume 8)|Neal Stephenson|Science Fiction|A pizza delivery driver becomes a hacker in a cyberpunk future.|2
+B0660|The Left Hand of Darkness (Volume 8)|Ursula K. Le Guin|Science Fiction|An envoy explores a planet of gender-fluid aliens.|4
+B0661|The Girl with the Dragon Tattoo (Volume 8)|Stieg Larsson|Mystery|A journalist and a hacker investigate a decades-old disappearance.|4
+B0662|The Girl Who Played with Fire (Volume 8)|Stieg Larsson|Thriller|Lisbeth Salander's dangerous past catches up with her.|5
+B0663|The Girl Who Kicked the Hornets' Nest (Volume 8)|Stieg Larsson|Thriller|The final installment of the Millennium series brings revelations.|5
+B0664|Gone Girl (Volume 8)|Gillian Flynn|Thriller|A twisted tale of marriage, lies, and murder on the anniversary of a disappearance.|1
+B0665|The Da Vinci Code (Volume 8)|Dan Brown|Mystery|A symbologist races against time to solve an ancient religious mystery.|1
+B0666|Angels & Demons (Volume 8)|Dan Brown|Thriller|A physicist and a symbologist uncover a Vatican conspiracy.|5
+B0667|The Silence of the Lambs (Volume 8)|Thomas Harris|Thriller|An FBI trainee seeks help from a brilliant cannibal psychopath.|3
+B0668|Murder on the Orient Express (Volume 8)|Agatha Christie|Mystery|Detective Hercule Poirot solves a locked-room train murder.|3
+B0669|And Then There Were None (Volume 8)|Agatha Christie|Mystery|Ten strangers are summoned to an island and killed one by one.|1
+B0670|The Hound of the Baskervilles (Volume 8)|Arthur Conan Doyle|Mystery|Sherlock Holmes investigates a supernatural curse in the moors.|1
+B0671|The Shining (Volume 8)|Stephen King|Horror|A family caretaker goes mad in an isolated haunted hotel during winter.|3
+B0672|It (Volume 8)|Stephen King|Horror|A group of childhood friends battle an ancient evil entity.|3
+B0673|The Stand (Volume 8)|Stephen King|Horror|Survivors of a apocalyptic plague struggle for power and survival.|2
+B0674|Dracula (Volume 8)|Bram Stoker|Horror|The classic vampire novel told through letters and diary entries.|5
+B0675|Poe's Complete Works (Volume 8)|Edgar Allan Poe|Horror|A collection of dark and atmospheric short stories and poems.|3
+B0676|The Exorcist (Volume 8)|William Peter Blatty|Horror|Priests battle demonic possession in a terrifying fight for a girl's soul.|3
+B0677|House of Leaves (Volume 8)|Mark Z. Danielewski|Horror|A mind-bending horror novel about a house larger on the inside.|4
+B0678|The Haunting of Hill House (Volume 8)|Shirley Jackson|Horror|A psychological gothic novel about a haunted mansion and disturbed minds.|2
+B0679|Misery (Volume 8)|Stephen King|Horror|A famous author is held captive by an obsessed fan.|2
+B0680|The Ring (Volume 8)|Koji Suzuki|Horror|A cursed videotape kills anyone who watches it within seven days.|3
+B0681|Outlander (Volume 8)|Diana Gabaldon|Romance|A time-traveling woman falls in love with a Highland warrior.|4
+B0682|The Notebook (Volume 8)|Nicholas Sparks|Romance|A touching love story spanning decades separated by class.|2
+B0683|Me Before You (Volume 8)|Jojo Moyes|Romance|A caregiver falls in love with her disabled employer.|1
+B0684|The Fault in Our Stars (Volume 8)|John Green|Romance|Two teenagers with cancer share a profound love story.|5
+B0685|A Walk to Remember (Volume 8)|Nicholas Sparks|Romance|Young love is tested by a girl's terminal illness.|2
+B0686|Bridgerton: The Duke and I (Volume 8)|Julia Quinn|Romance|A lonely noblewoman and a duke form an unexpected partnership.|1
+B0687|Pride and Prejudice and Zombies (Volume 8)|Seth Grahame-Smith|Romance|Jane Austen's classic with added zombie apocalypse.|1
+B0688|The Time Traveler's Wife (Volume 8)|Audrey Niffenegger|Romance|A man with a condition that makes him time travel loves a woman.|2
+B0689|Beautiful (Volume 8)|Christina Lauren|Romance|A musician and an artist discover passion and healing.|1
+B0690|It Ends with Us (Volume 8)|Colleen Hoover|Romance|A woman faces domestic violence in her relationship.|1
+B0691|The Adventures of Sherlock Holmes (Volume 8)|Arthur Conan Doyle|Adventure|A collection of detective stories featuring the brilliant Sherlock Holmes.|3
+B0692|Around the World in Eighty Days (Volume 8)|Jules Verne|Adventure|A wealthy man races around the globe to win a wager.|3
+B0693|Journey to the Center of the Earth (Volume 8)|Jules Verne|Adventure|Explorers discover a hidden world beneath the Earth's surface.|4
+B0694|The Count of Monte Cristo (Volume 8)|Alexandre Dumas|Adventure|A wrongly imprisoned man escapes and seeks elaborate revenge.|4
+B0695|The Three Musketeers (Volume 8)|Alexandre Dumas|Adventure|A young man joins three musketeers in swashbuckling adventures.|1
+B0696|Treasure Island (Volume 8)|Robert Louis Stevenson|Adventure|A boy joins a search for pirate treasure on a dangerous island.|4
+B0697|The Bourne Identity (Volume 8)|Robert Ludlum|Thriller|A highly trained assassin with amnesia must discover who he is.|2
+B0698|The Bourne Supremacy (Volume 8)|Robert Ludlum|Thriller|Jason Bourne goes on the run while being hunted.|1
+B0699|The Bourne Ultimatum (Volume 8)|Robert Ludlum|Thriller|The final revelation of Jason Bourne's true identity.|5
+B0700|The Hunt for Red October (Volume 8)|Tom Clancy|Thriller|A Soviet submarine captain defects to the West.|5
+B0701|All the Light We Cannot See (Volume 8)|Anthony Doerr|Historical|A blind French girl and a German boy's lives intertwine during WWII.|4
+B0702|The Book Thief (Volume 8)|Markus Zusak|Historical|A girl steals books during Nazi Germany and shares them.|3
+B0703|The Nightingale (Volume 8)|Kristin Hannah|Historical|Two sisters survive and resist during the Nazi occupation of France.|4
+B0704|Code Name Verity (Volume 8)|Elizabeth Wein|Historical|Two girls in WWII are caught in a web of espionage and secrets.|5
+B0705|The Pillars of the Earth (Volume 8)|Ken Follett|Historical|An epic spanning a century of cathedral building and family drama.|4
+B0706|Wolf Hall (Volume 8)|Hilary Mantel|Historical|A reimagining of Thomas Cromwell's rise to power in Tudor England.|3
+B0707|I, Claudius (Volume 8)|Robert Graves|Historical|The autobiography of a Roman emperor navigating political treachery.|1
+B0708|Beloved (Volume 8)|Toni Morrison|Historical|A former slave living free is haunted by her traumatic past.|3
+B0709|The Underground Railroad (Volume 8)|Colson Whitehead|Historical|An alternate history where the Underground Railroad is a real train.|5
+B0710|Pachinko (Volume 8)|Min Jin Lee|Historical|Three generations of a Korean family endure colonization and war.|5
+B0711|Educated (Volume 8)|Tara Westover|Memoir|A woman raised by survivalists escapes to get an education.|1
+B0712|Becoming (Volume 8)|Michelle Obama|Memoir|The former First Lady's journey from Chicago to the White House.|2
+B0713|I Am Malala (Volume 8)|Malala Yousafzai|Biography|A girl's fight for education rights after a Taliban attack.|2
+B0714|The Diary of Anne Frank (Volume 8)|Anne Frank|Memoir|A Jewish girl's diary during the Nazi occupation of Holland.|1
+B0715|Long Walk to Freedom (Volume 8)|Nelson Mandela|Memoir|An anti-apartheid activist's struggle and path to presidency.|2
+B0716|My Life (Volume 8)|Bill Clinton|Memoir|The 42nd president reflects on his political career and personal life.|2
+B0717|A Brief History of My Family Curse (Volume 8)|Christopher Buckley|Memoir|A humorous family memoir filled with eccentric relatives.|5
+B0718|When Breath Becomes Air (Volume 8)|Paul Kalanithi|Memoir|A neurosurgeon confronts mortality when diagnosed with terminal cancer.|2
+B0719|Born a Crime (Volume 8)|Trevor Noah|Memoir|A South African comedian's childhood during apartheid.|3
+B0720|The Girl, Interrupted (Volume 8)|Susanna Kaysen|Memoir|A woman's memoir of mental illness and psychiatric hospitalization.|5
+B0721|To Kill a Mockingbird (Volume 9)|Harper Lee|Fiction|A gripping tale of racial injustice and childhood innocence in the American South.|1
+B0722|1984 (Volume 9)|George Orwell|Fiction|A dystopian novel about totalitarianism and surveillance in a bleak future world.|5
+B0723|The Great Gatsby (Volume 9)|F. Scott Fitzgerald|Fiction|A tragic love story set in the Jazz Age of 1920s New York.|1
+B0724|Pride and Prejudice (Volume 9)|Jane Austen|Romance|A witty romance about Elizabeth Bennet and the proud Mr. Darcy.|2
+B0725|Jane Eyre (Volume 9)|Charlotte Brontë|Romance|A gothic romance of a spirited governess and her mysterious employer.|4
+B0726|Wuthering Heights (Volume 9)|Emily Brontë|Gothic|A dark tale of passionate love and revenge on the Yorkshire moors.|3
+B0727|The Catcher in the Rye (Volume 9)|J.D. Salinger|Fiction|A coming-of-age story about troubled teenager Holden Caulfield.|2
+B0728|Moby-Dick (Volume 9)|Herman Melville|Adventure|An epic tale of Captain Ahab's obsession with hunting the white whale.|3
+B0729|Frankenstein (Volume 9)|Mary Shelley|Horror|A groundbreaking gothic novel about ambition and scientific hubris.|5
+B0730|The Picture of Dorian Gray (Volume 9)|Oscar Wilde|Gothic|A philosophical novel about beauty, morality, and corruption.|3
+B0731|The Hobbit (Volume 9)|J.R.R. Tolkien|Fantasy|A hobbit's unexpected adventure in a world of dragons and magic.|1
+B0732|The Lord of the Rings: The Fellowship of the Ring (Volume 9)|J.R.R. Tolkien|Fantasy|Epic fantasy quest to destroy a powerful ring in Middle-earth.|4
+B0733|Harry Potter and the Sorcerer's Stone (Volume 9)|J.K. Rowling|Fantasy|A young wizard discovers his magical heritage at Hogwarts School.|4
+B0734|Harry Potter and the Chamber of Secrets (Volume 9)|J.K. Rowling|Fantasy|Harry's second year at Hogwarts brings mysterious dangers.|2
+B0735|Harry Potter and the Prisoner of Azkaban (Volume 9)|J.K. Rowling|Fantasy|An escaped prisoner and dementors threaten Harry's safety.|1
+B0736|A Game of Thrones (Volume 9)|George R.R. Martin|Fantasy|Complex political intrigue and warfare in a medieval fantasy realm.|1
+B0737|The Name of the Wind (Volume 9)|Patrick Rothfuss|Fantasy|A beautiful tale of a legendary magician recounting his past.|5
+B0738|Mistborn (Volume 9)|Brandon Sanderson|Fantasy|Epic fantasy with magic systems and a protagonist seeking freedom.|1
+B0739|The Way of Kings (Volume 9)|Brandon Sanderson|Fantasy|An expansive fantasy epic with multiple POV characters and deep world-building.|5
+B0740|Eragon (Volume 9)|Christopher Paolini|Fantasy|A young farm boy discovers a dragon egg and becomes a dragon rider.|1
+B0741|Dune (Volume 9)|Frank Herbert|Science Fiction|Epic space opera about politics, religion, and control of a desert planet.|4
+B0742|The Foundation (Volume 9)|Isaac Asimov|Science Fiction|A brilliant mathematician attempts to preserve civilization through psychohistory.|2
+B0743|Brave New World (Volume 9)|Aldous Huxley|Science Fiction|A disturbing vision of a future society driven by conformity and pleasure.|5
+B0744|Neuromancer (Volume 9)|William Gibson|Science Fiction|A cyberpunk classic about a washed-up computer hacker hired for one last job.|5
+B0745|The Martian (Volume 9)|Andy Weir|Science Fiction|A stranded astronaut uses his ingenuity to survive on Mars.|1
+B0746|Ready Player One (Volume 9)|Ernest Cline|Science Fiction|A treasure hunt in a massive virtual reality world.|5
+B0747|Ender's Game (Volume 9)|Orson Scott Card|Science Fiction|A brilliant child is trained to command an alien war.|5
+B0748|Foundation's Edge (Volume 9)|Isaac Asimov|Science Fiction|Characters travel to discovers the hidden purpose of the Foundation.|5
+B0749|Snow Crash (Volume 9)|Neal Stephenson|Science Fiction|A pizza delivery driver becomes a hacker in a cyberpunk future.|2
+B0750|The Left Hand of Darkness (Volume 9)|Ursula K. Le Guin|Science Fiction|An envoy explores a planet of gender-fluid aliens.|1
+B0751|The Girl with the Dragon Tattoo (Volume 9)|Stieg Larsson|Mystery|A journalist and a hacker investigate a decades-old disappearance.|3
+B0752|The Girl Who Played with Fire (Volume 9)|Stieg Larsson|Thriller|Lisbeth Salander's dangerous past catches up with her.|5
+B0753|The Girl Who Kicked the Hornets' Nest (Volume 9)|Stieg Larsson|Thriller|The final installment of the Millennium series brings revelations.|4
+B0754|Gone Girl (Volume 9)|Gillian Flynn|Thriller|A twisted tale of marriage, lies, and murder on the anniversary of a disappearance.|3
+B0755|The Da Vinci Code (Volume 9)|Dan Brown|Mystery|A symbologist races against time to solve an ancient religious mystery.|2
+B0756|Angels & Demons (Volume 9)|Dan Brown|Thriller|A physicist and a symbologist uncover a Vatican conspiracy.|5
+B0757|The Silence of the Lambs (Volume 9)|Thomas Harris|Thriller|An FBI trainee seeks help from a brilliant cannibal psychopath.|2
+B0758|Murder on the Orient Express (Volume 9)|Agatha Christie|Mystery|Detective Hercule Poirot solves a locked-room train murder.|4
+B0759|And Then There Were None (Volume 9)|Agatha Christie|Mystery|Ten strangers are summoned to an island and killed one by one.|5
+B0760|The Hound of the Baskervilles (Volume 9)|Arthur Conan Doyle|Mystery|Sherlock Holmes investigates a supernatural curse in the moors.|2
+B0761|The Shining (Volume 9)|Stephen King|Horror|A family caretaker goes mad in an isolated haunted hotel during winter.|4
+B0762|It (Volume 9)|Stephen King|Horror|A group of childhood friends battle an ancient evil entity.|3
+B0763|The Stand (Volume 9)|Stephen King|Horror|Survivors of a apocalyptic plague struggle for power and survival.|1
+B0764|Dracula (Volume 9)|Bram Stoker|Horror|The classic vampire novel told through letters and diary entries.|4
+B0765|Poe's Complete Works (Volume 9)|Edgar Allan Poe|Horror|A collection of dark and atmospheric short stories and poems.|1
+B0766|The Exorcist (Volume 9)|William Peter Blatty|Horror|Priests battle demonic possession in a terrifying fight for a girl's soul.|1
+B0767|House of Leaves (Volume 9)|Mark Z. Danielewski|Horror|A mind-bending horror novel about a house larger on the inside.|4
+B0768|The Haunting of Hill House (Volume 9)|Shirley Jackson|Horror|A psychological gothic novel about a haunted mansion and disturbed minds.|5
+B0769|Misery (Volume 9)|Stephen King|Horror|A famous author is held captive by an obsessed fan.|3
+B0770|The Ring (Volume 9)|Koji Suzuki|Horror|A cursed videotape kills anyone who watches it within seven days.|4
+B0771|Outlander (Volume 9)|Diana Gabaldon|Romance|A time-traveling woman falls in love with a Highland warrior.|1
+B0772|The Notebook (Volume 9)|Nicholas Sparks|Romance|A touching love story spanning decades separated by class.|3
+B0773|Me Before You (Volume 9)|Jojo Moyes|Romance|A caregiver falls in love with her disabled employer.|1
+B0774|The Fault in Our Stars (Volume 9)|John Green|Romance|Two teenagers with cancer share a profound love story.|2
+B0775|A Walk to Remember (Volume 9)|Nicholas Sparks|Romance|Young love is tested by a girl's terminal illness.|1
+B0776|Bridgerton: The Duke and I (Volume 9)|Julia Quinn|Romance|A lonely noblewoman and a duke form an unexpected partnership.|5
+B0777|Pride and Prejudice and Zombies (Volume 9)|Seth Grahame-Smith|Romance|Jane Austen's classic with added zombie apocalypse.|1
+B0778|The Time Traveler's Wife (Volume 9)|Audrey Niffenegger|Romance|A man with a condition that makes him time travel loves a woman.|5
+B0779|Beautiful (Volume 9)|Christina Lauren|Romance|A musician and an artist discover passion and healing.|5
+B0780|It Ends with Us (Volume 9)|Colleen Hoover|Romance|A woman faces domestic violence in her relationship.|3
+B0781|The Adventures of Sherlock Holmes (Volume 9)|Arthur Conan Doyle|Adventure|A collection of detective stories featuring the brilliant Sherlock Holmes.|4
+B0782|Around the World in Eighty Days (Volume 9)|Jules Verne|Adventure|A wealthy man races around the globe to win a wager.|5
+B0783|Journey to the Center of the Earth (Volume 9)|Jules Verne|Adventure|Explorers discover a hidden world beneath the Earth's surface.|3
+B0784|The Count of Monte Cristo (Volume 9)|Alexandre Dumas|Adventure|A wrongly imprisoned man escapes and seeks elaborate revenge.|5
+B0785|The Three Musketeers (Volume 9)|Alexandre Dumas|Adventure|A young man joins three musketeers in swashbuckling adventures.|1
+B0786|Treasure Island (Volume 9)|Robert Louis Stevenson|Adventure|A boy joins a search for pirate treasure on a dangerous island.|3
+B0787|The Bourne Identity (Volume 9)|Robert Ludlum|Thriller|A highly trained assassin with amnesia must discover who he is.|3
+B0788|The Bourne Supremacy (Volume 9)|Robert Ludlum|Thriller|Jason Bourne goes on the run while being hunted.|4
+B0789|The Bourne Ultimatum (Volume 9)|Robert Ludlum|Thriller|The final revelation of Jason Bourne's true identity.|3
+B0790|The Hunt for Red October (Volume 9)|Tom Clancy|Thriller|A Soviet submarine captain defects to the West.|4
+B0791|All the Light We Cannot See (Volume 9)|Anthony Doerr|Historical|A blind French girl and a German boy's lives intertwine during WWII.|1
+B0792|The Book Thief (Volume 9)|Markus Zusak|Historical|A girl steals books during Nazi Germany and shares them.|5
+B0793|The Nightingale (Volume 9)|Kristin Hannah|Historical|Two sisters survive and resist during the Nazi occupation of France.|4
+B0794|Code Name Verity (Volume 9)|Elizabeth Wein|Historical|Two girls in WWII are caught in a web of espionage and secrets.|4
+B0795|The Pillars of the Earth (Volume 9)|Ken Follett|Historical|An epic spanning a century of cathedral building and family drama.|5
+B0796|Wolf Hall (Volume 9)|Hilary Mantel|Historical|A reimagining of Thomas Cromwell's rise to power in Tudor England.|3
+B0797|I, Claudius (Volume 9)|Robert Graves|Historical|The autobiography of a Roman emperor navigating political treachery.|3
+B0798|Beloved (Volume 9)|Toni Morrison|Historical|A former slave living free is haunted by her traumatic past.|1
+B0799|The Underground Railroad (Volume 9)|Colson Whitehead|Historical|An alternate history where the Underground Railroad is a real train.|2
+B0800|Pachinko (Volume 9)|Min Jin Lee|Historical|Three generations of a Korean family endure colonization and war.|2
+B0801|Educated (Volume 9)|Tara Westover|Memoir|A woman raised by survivalists escapes to get an education.|4
+B0802|Becoming (Volume 9)|Michelle Obama|Memoir|The former First Lady's journey from Chicago to the White House.|5
+B0803|I Am Malala (Volume 9)|Malala Yousafzai|Biography|A girl's fight for education rights after a Taliban attack.|5
+B0804|The Diary of Anne Frank (Volume 9)|Anne Frank|Memoir|A Jewish girl's diary during the Nazi occupation of Holland.|3
+B0805|Long Walk to Freedom (Volume 9)|Nelson Mandela|Memoir|An anti-apartheid activist's struggle and path to presidency.|3
+B0806|My Life (Volume 9)|Bill Clinton|Memoir|The 42nd president reflects on his political career and personal life.|4
+B0807|A Brief History of My Family Curse (Volume 9)|Christopher Buckley|Memoir|A humorous family memoir filled with eccentric relatives.|5
+B0808|When Breath Becomes Air (Volume 9)|Paul Kalanithi|Memoir|A neurosurgeon confronts mortality when diagnosed with terminal cancer.|2
+B0809|Born a Crime (Volume 9)|Trevor Noah|Memoir|A South African comedian's childhood during apartheid.|5
+B0810|The Girl, Interrupted (Volume 9)|Susanna Kaysen|Memoir|A woman's memoir of mental illness and psychiatric hospitalization.|3
+B0811|To Kill a Mockingbird (Volume 10)|Harper Lee|Fiction|A gripping tale of racial injustice and childhood innocence in the American South.|2
+B0812|1984 (Volume 10)|George Orwell|Fiction|A dystopian novel about totalitarianism and surveillance in a bleak future world.|3
+B0813|The Great Gatsby (Volume 10)|F. Scott Fitzgerald|Fiction|A tragic love story set in the Jazz Age of 1920s New York.|4
+B0814|Pride and Prejudice (Volume 10)|Jane Austen|Romance|A witty romance about Elizabeth Bennet and the proud Mr. Darcy.|4
+B0815|Jane Eyre (Volume 10)|Charlotte Brontë|Romance|A gothic romance of a spirited governess and her mysterious employer.|3
+B0816|Wuthering Heights (Volume 10)|Emily Brontë|Gothic|A dark tale of passionate love and revenge on the Yorkshire moors.|1
+B0817|The Catcher in the Rye (Volume 10)|J.D. Salinger|Fiction|A coming-of-age story about troubled teenager Holden Caulfield.|5
+B0818|Moby-Dick (Volume 10)|Herman Melville|Adventure|An epic tale of Captain Ahab's obsession with hunting the white whale.|5
+B0819|Frankenstein (Volume 10)|Mary Shelley|Horror|A groundbreaking gothic novel about ambition and scientific hubris.|3
+B0820|The Picture of Dorian Gray (Volume 10)|Oscar Wilde|Gothic|A philosophical novel about beauty, morality, and corruption.|5
+B0821|The Hobbit (Volume 10)|J.R.R. Tolkien|Fantasy|A hobbit's unexpected adventure in a world of dragons and magic.|4
+B0822|The Lord of the Rings: The Fellowship of the Ring (Volume 10)|J.R.R. Tolkien|Fantasy|Epic fantasy quest to destroy a powerful ring in Middle-earth.|2
+B0823|Harry Potter and the Sorcerer's Stone (Volume 10)|J.K. Rowling|Fantasy|A young wizard discovers his magical heritage at Hogwarts School.|4
+B0824|Harry Potter and the Chamber of Secrets (Volume 10)|J.K. Rowling|Fantasy|Harry's second year at Hogwarts brings mysterious dangers.|4
+B0825|Harry Potter and the Prisoner of Azkaban (Volume 10)|J.K. Rowling|Fantasy|An escaped prisoner and dementors threaten Harry's safety.|2
+B0826|A Game of Thrones (Volume 10)|George R.R. Martin|Fantasy|Complex political intrigue and warfare in a medieval fantasy realm.|3
+B0827|The Name of the Wind (Volume 10)|Patrick Rothfuss|Fantasy|A beautiful tale of a legendary magician recounting his past.|1
+B0828|Mistborn (Volume 10)|Brandon Sanderson|Fantasy|Epic fantasy with magic systems and a protagonist seeking freedom.|2
+B0829|The Way of Kings (Volume 10)|Brandon Sanderson|Fantasy|An expansive fantasy epic with multiple POV characters and deep world-building.|3
+B0830|Eragon (Volume 10)|Christopher Paolini|Fantasy|A young farm boy discovers a dragon egg and becomes a dragon rider.|1
+B0831|Dune (Volume 10)|Frank Herbert|Science Fiction|Epic space opera about politics, religion, and control of a desert planet.|2
+B0832|The Foundation (Volume 10)|Isaac Asimov|Science Fiction|A brilliant mathematician attempts to preserve civilization through psychohistory.|4
+B0833|Brave New World (Volume 10)|Aldous Huxley|Science Fiction|A disturbing vision of a future society driven by conformity and pleasure.|1
+B0834|Neuromancer (Volume 10)|William Gibson|Science Fiction|A cyberpunk classic about a washed-up computer hacker hired for one last job.|1
+B0835|The Martian (Volume 10)|Andy Weir|Science Fiction|A stranded astronaut uses his ingenuity to survive on Mars.|1
+B0836|Ready Player One (Volume 10)|Ernest Cline|Science Fiction|A treasure hunt in a massive virtual reality world.|1
+B0837|Ender's Game (Volume 10)|Orson Scott Card|Science Fiction|A brilliant child is trained to command an alien war.|1
+B0838|Foundation's Edge (Volume 10)|Isaac Asimov|Science Fiction|Characters travel to discovers the hidden purpose of the Foundation.|2
+B0839|Snow Crash (Volume 10)|Neal Stephenson|Science Fiction|A pizza delivery driver becomes a hacker in a cyberpunk future.|2
+B0840|The Left Hand of Darkness (Volume 10)|Ursula K. Le Guin|Science Fiction|An envoy explores a planet of gender-fluid aliens.|5
+B0841|The Girl with the Dragon Tattoo (Volume 10)|Stieg Larsson|Mystery|A journalist and a hacker investigate a decades-old disappearance.|2
+B0842|The Girl Who Played with Fire (Volume 10)|Stieg Larsson|Thriller|Lisbeth Salander's dangerous past catches up with her.|1
+B0843|The Girl Who Kicked the Hornets' Nest (Volume 10)|Stieg Larsson|Thriller|The final installment of the Millennium series brings revelations.|2
+B0844|Gone Girl (Volume 10)|Gillian Flynn|Thriller|A twisted tale of marriage, lies, and murder on the anniversary of a disappearance.|4
+B0845|The Da Vinci Code (Volume 10)|Dan Brown|Mystery|A symbologist races against time to solve an ancient religious mystery.|4
+B0846|Angels & Demons (Volume 10)|Dan Brown|Thriller|A physicist and a symbologist uncover a Vatican conspiracy.|5
+B0847|The Silence of the Lambs (Volume 10)|Thomas Harris|Thriller|An FBI trainee seeks help from a brilliant cannibal psychopath.|3
+B0848|Murder on the Orient Express (Volume 10)|Agatha Christie|Mystery|Detective Hercule Poirot solves a locked-room train murder.|1
+B0849|And Then There Were None (Volume 10)|Agatha Christie|Mystery|Ten strangers are summoned to an island and killed one by one.|4
+B0850|The Hound of the Baskervilles (Volume 10)|Arthur Conan Doyle|Mystery|Sherlock Holmes investigates a supernatural curse in the moors.|4
+B0851|The Shining (Volume 10)|Stephen King|Horror|A family caretaker goes mad in an isolated haunted hotel during winter.|2
+B0852|It (Volume 10)|Stephen King|Horror|A group of childhood friends battle an ancient evil entity.|1
+B0853|The Stand (Volume 10)|Stephen King|Horror|Survivors of a apocalyptic plague struggle for power and survival.|1
+B0854|Dracula (Volume 10)|Bram Stoker|Horror|The classic vampire novel told through letters and diary entries.|2
+B0855|Poe's Complete Works (Volume 10)|Edgar Allan Poe|Horror|A collection of dark and atmospheric short stories and poems.|2
+B0856|The Exorcist (Volume 10)|William Peter Blatty|Horror|Priests battle demonic possession in a terrifying fight for a girl's soul.|4
+B0857|House of Leaves (Volume 10)|Mark Z. Danielewski|Horror|A mind-bending horror novel about a house larger on the inside.|1
+B0858|The Haunting of Hill House (Volume 10)|Shirley Jackson|Horror|A psychological gothic novel about a haunted mansion and disturbed minds.|4
+B0859|Misery (Volume 10)|Stephen King|Horror|A famous author is held captive by an obsessed fan.|3
+B0860|The Ring (Volume 10)|Koji Suzuki|Horror|A cursed videotape kills anyone who watches it within seven days.|5
+B0861|Outlander (Volume 10)|Diana Gabaldon|Romance|A time-traveling woman falls in love with a Highland warrior.|5
+B0862|The Notebook (Volume 10)|Nicholas Sparks|Romance|A touching love story spanning decades separated by class.|5
+B0863|Me Before You (Volume 10)|Jojo Moyes|Romance|A caregiver falls in love with her disabled employer.|2
+B0864|The Fault in Our Stars (Volume 10)|John Green|Romance|Two teenagers with cancer share a profound love story.|2
+B0865|A Walk to Remember (Volume 10)|Nicholas Sparks|Romance|Young love is tested by a girl's terminal illness.|1
+B0866|Bridgerton: The Duke and I (Volume 10)|Julia Quinn|Romance|A lonely noblewoman and a duke form an unexpected partnership.|4
+B0867|Pride and Prejudice and Zombies (Volume 10)|Seth Grahame-Smith|Romance|Jane Austen's classic with added zombie apocalypse.|4
+B0868|The Time Traveler's Wife (Volume 10)|Audrey Niffenegger|Romance|A man with a condition that makes him time travel loves a woman.|1
+B0869|Beautiful (Volume 10)|Christina Lauren|Romance|A musician and an artist discover passion and healing.|2
+B0870|It Ends with Us (Volume 10)|Colleen Hoover|Romance|A woman faces domestic violence in her relationship.|4
+B0871|The Adventures of Sherlock Holmes (Volume 10)|Arthur Conan Doyle|Adventure|A collection of detective stories featuring the brilliant Sherlock Holmes.|2
+B0872|Around the World in Eighty Days (Volume 10)|Jules Verne|Adventure|A wealthy man races around the globe to win a wager.|3
+B0873|Journey to the Center of the Earth (Volume 10)|Jules Verne|Adventure|Explorers discover a hidden world beneath the Earth's surface.|3
+B0874|The Count of Monte Cristo (Volume 10)|Alexandre Dumas|Adventure|A wrongly imprisoned man escapes and seeks elaborate revenge.|5
+B0875|The Three Musketeers (Volume 10)|Alexandre Dumas|Adventure|A young man joins three musketeers in swashbuckling adventures.|2
+B0876|Treasure Island (Volume 10)|Robert Louis Stevenson|Adventure|A boy joins a search for pirate treasure on a dangerous island.|5
+B0877|The Bourne Identity (Volume 10)|Robert Ludlum|Thriller|A highly trained assassin with amnesia must discover who he is.|2
+B0878|The Bourne Supremacy (Volume 10)|Robert Ludlum|Thriller|Jason Bourne goes on the run while being hunted.|5
+B0879|The Bourne Ultimatum (Volume 10)|Robert Ludlum|Thriller|The final revelation of Jason Bourne's true identity.|3
+B0880|The Hunt for Red October (Volume 10)|Tom Clancy|Thriller|A Soviet submarine captain defects to the West.|3
+B0881|All the Light We Cannot See (Volume 10)|Anthony Doerr|Historical|A blind French girl and a German boy's lives intertwine during WWII.|5
+B0882|The Book Thief (Volume 10)|Markus Zusak|Historical|A girl steals books during Nazi Germany and shares them.|2
+B0883|The Nightingale (Volume 10)|Kristin Hannah|Historical|Two sisters survive and resist during the Nazi occupation of France.|5
+B0884|Code Name Verity (Volume 10)|Elizabeth Wein|Historical|Two girls in WWII are caught in a web of espionage and secrets.|2
+B0885|The Pillars of the Earth (Volume 10)|Ken Follett|Historical|An epic spanning a century of cathedral building and family drama.|2
+B0886|Wolf Hall (Volume 10)|Hilary Mantel|Historical|A reimagining of Thomas Cromwell's rise to power in Tudor England.|4
+B0887|I, Claudius (Volume 10)|Robert Graves|Historical|The autobiography of a Roman emperor navigating political treachery.|5
+B0888|Beloved (Volume 10)|Toni Morrison|Historical|A former slave living free is haunted by her traumatic past.|3
+B0889|The Underground Railroad (Volume 10)|Colson Whitehead|Historical|An alternate history where the Underground Railroad is a real train.|2
+B0890|Pachinko (Volume 10)|Min Jin Lee|Historical|Three generations of a Korean family endure colonization and war.|5
+B0891|Educated (Volume 10)|Tara Westover|Memoir|A woman raised by survivalists escapes to get an education.|2
+B0892|Becoming (Volume 10)|Michelle Obama|Memoir|The former First Lady's journey from Chicago to the White House.|5
+B0893|I Am Malala (Volume 10)|Malala Yousafzai|Biography|A girl's fight for education rights after a Taliban attack.|1
+B0894|The Diary of Anne Frank (Volume 10)|Anne Frank|Memoir|A Jewish girl's diary during the Nazi occupation of Holland.|1
+B0895|Long Walk to Freedom (Volume 10)|Nelson Mandela|Memoir|An anti-apartheid activist's struggle and path to presidency.|1
+B0896|My Life (Volume 10)|Bill Clinton|Memoir|The 42nd president reflects on his political career and personal life.|3
+B0897|A Brief History of My Family Curse (Volume 10)|Christopher Buckley|Memoir|A humorous family memoir filled with eccentric relatives.|4
+B0898|When Breath Becomes Air (Volume 10)|Paul Kalanithi|Memoir|A neurosurgeon confronts mortality when diagnosed with terminal cancer.|4
+B0899|Born a Crime (Volume 10)|Trevor Noah|Memoir|A South African comedian's childhood during apartheid.|1
+B0900|The Girl, Interrupted (Volume 10)|Susanna Kaysen|Memoir|A woman's memoir of mental illness and psychiatric hospitalization.|5
+B0901|To Kill a Mockingbird (Volume 11)|Harper Lee|Fiction|A gripping tale of racial injustice and childhood innocence in the American South.|1
+B0902|1984 (Volume 11)|George Orwell|Fiction|A dystopian novel about totalitarianism and surveillance in a bleak future world.|2
+B0903|The Great Gatsby (Volume 11)|F. Scott Fitzgerald|Fiction|A tragic love story set in the Jazz Age of 1920s New York.|2
+B0904|Pride and Prejudice (Volume 11)|Jane Austen|Romance|A witty romance about Elizabeth Bennet and the proud Mr. Darcy.|2
+B0905|Jane Eyre (Volume 11)|Charlotte Brontë|Romance|A gothic romance of a spirited governess and her mysterious employer.|4
+B0906|Wuthering Heights (Volume 11)|Emily Brontë|Gothic|A dark tale of passionate love and revenge on the Yorkshire moors.|1
+B0907|The Catcher in the Rye (Volume 11)|J.D. Salinger|Fiction|A coming-of-age story about troubled teenager Holden Caulfield.|4
+B0908|Moby-Dick (Volume 11)|Herman Melville|Adventure|An epic tale of Captain Ahab's obsession with hunting the white whale.|4
+B0909|Frankenstein (Volume 11)|Mary Shelley|Horror|A groundbreaking gothic novel about ambition and scientific hubris.|1
+B0910|The Picture of Dorian Gray (Volume 11)|Oscar Wilde|Gothic|A philosophical novel about beauty, morality, and corruption.|4
+B0911|The Hobbit (Volume 11)|J.R.R. Tolkien|Fantasy|A hobbit's unexpected adventure in a world of dragons and magic.|3
+B0912|The Lord of the Rings: The Fellowship of the Ring (Volume 11)|J.R.R. Tolkien|Fantasy|Epic fantasy quest to destroy a powerful ring in Middle-earth.|1
+B0913|Harry Potter and the Sorcerer's Stone (Volume 11)|J.K. Rowling|Fantasy|A young wizard discovers his magical heritage at Hogwarts School.|2
+B0914|Harry Potter and the Chamber of Secrets (Volume 11)|J.K. Rowling|Fantasy|Harry's second year at Hogwarts brings mysterious dangers.|5
+B0915|Harry Potter and the Prisoner of Azkaban (Volume 11)|J.K. Rowling|Fantasy|An escaped prisoner and dementors threaten Harry's safety.|3
+B0916|A Game of Thrones (Volume 11)|George R.R. Martin|Fantasy|Complex political intrigue and warfare in a medieval fantasy realm.|1
+B0917|The Name of the Wind (Volume 11)|Patrick Rothfuss|Fantasy|A beautiful tale of a legendary magician recounting his past.|4
+B0918|Mistborn (Volume 11)|Brandon Sanderson|Fantasy|Epic fantasy with magic systems and a protagonist seeking freedom.|3
+B0919|The Way of Kings (Volume 11)|Brandon Sanderson|Fantasy|An expansive fantasy epic with multiple POV characters and deep world-building.|5
+B0920|Eragon (Volume 11)|Christopher Paolini|Fantasy|A young farm boy discovers a dragon egg and becomes a dragon rider.|1
+B0921|Dune (Volume 11)|Frank Herbert|Science Fiction|Epic space opera about politics, religion, and control of a desert planet.|4
+B0922|The Foundation (Volume 11)|Isaac Asimov|Science Fiction|A brilliant mathematician attempts to preserve civilization through psychohistory.|3
+B0923|Brave New World (Volume 11)|Aldous Huxley|Science Fiction|A disturbing vision of a future society driven by conformity and pleasure.|4
+B0924|Neuromancer (Volume 11)|William Gibson|Science Fiction|A cyberpunk classic about a washed-up computer hacker hired for one last job.|3
+B0925|The Martian (Volume 11)|Andy Weir|Science Fiction|A stranded astronaut uses his ingenuity to survive on Mars.|3
+B0926|Ready Player One (Volume 11)|Ernest Cline|Science Fiction|A treasure hunt in a massive virtual reality world.|4
+B0927|Ender's Game (Volume 11)|Orson Scott Card|Science Fiction|A brilliant child is trained to command an alien war.|5
+B0928|Foundation's Edge (Volume 11)|Isaac Asimov|Science Fiction|Characters travel to discovers the hidden purpose of the Foundation.|5
+B0929|Snow Crash (Volume 11)|Neal Stephenson|Science Fiction|A pizza delivery driver becomes a hacker in a cyberpunk future.|4
+B0930|The Left Hand of Darkness (Volume 11)|Ursula K. Le Guin|Science Fiction|An envoy explores a planet of gender-fluid aliens.|3
+B0931|The Girl with the Dragon Tattoo (Volume 11)|Stieg Larsson|Mystery|A journalist and a hacker investigate a decades-old disappearance.|4
+B0932|The Girl Who Played with Fire (Volume 11)|Stieg Larsson|Thriller|Lisbeth Salander's dangerous past catches up with her.|2
+B0933|The Girl Who Kicked the Hornets' Nest (Volume 11)|Stieg Larsson|Thriller|The final installment of the Millennium series brings revelations.|3
+B0934|Gone Girl (Volume 11)|Gillian Flynn|Thriller|A twisted tale of marriage, lies, and murder on the anniversary of a disappearance.|2
+B0935|The Da Vinci Code (Volume 11)|Dan Brown|Mystery|A symbologist races against time to solve an ancient religious mystery.|4
+B0936|Angels & Demons (Volume 11)|Dan Brown|Thriller|A physicist and a symbologist uncover a Vatican conspiracy.|1
+B0937|The Silence of the Lambs (Volume 11)|Thomas Harris|Thriller|An FBI trainee seeks help from a brilliant cannibal psychopath.|2
+B0938|Murder on the Orient Express (Volume 11)|Agatha Christie|Mystery|Detective Hercule Poirot solves a locked-room train murder.|3
+B0939|And Then There Were None (Volume 11)|Agatha Christie|Mystery|Ten strangers are summoned to an island and killed one by one.|4
+B0940|The Hound of the Baskervilles (Volume 11)|Arthur Conan Doyle|Mystery|Sherlock Holmes investigates a supernatural curse in the moors.|2
+B0941|The Shining (Volume 11)|Stephen King|Horror|A family caretaker goes mad in an isolated haunted hotel during winter.|1
+B0942|It (Volume 11)|Stephen King|Horror|A group of childhood friends battle an ancient evil entity.|4
+B0943|The Stand (Volume 11)|Stephen King|Horror|Survivors of a apocalyptic plague struggle for power and survival.|5
+B0944|Dracula (Volume 11)|Bram Stoker|Horror|The classic vampire novel told through letters and diary entries.|4
+B0945|Poe's Complete Works (Volume 11)|Edgar Allan Poe|Horror|A collection of dark and atmospheric short stories and poems.|1
+B0946|The Exorcist (Volume 11)|William Peter Blatty|Horror|Priests battle demonic possession in a terrifying fight for a girl's soul.|3
+B0947|House of Leaves (Volume 11)|Mark Z. Danielewski|Horror|A mind-bending horror novel about a house larger on the inside.|1
+B0948|The Haunting of Hill House (Volume 11)|Shirley Jackson|Horror|A psychological gothic novel about a haunted mansion and disturbed minds.|1
+B0949|Misery (Volume 11)|Stephen King|Horror|A famous author is held captive by an obsessed fan.|1
+B0950|The Ring (Volume 11)|Koji Suzuki|Horror|A cursed videotape kills anyone who watches it within seven days.|2
+B0951|Outlander (Volume 11)|Diana Gabaldon|Romance|A time-traveling woman falls in love with a Highland warrior.|3
+B0952|The Notebook (Volume 11)|Nicholas Sparks|Romance|A touching love story spanning decades separated by class.|4
+B0953|Me Before You (Volume 11)|Jojo Moyes|Romance|A caregiver falls in love with her disabled employer.|5
+B0954|The Fault in Our Stars (Volume 11)|John Green|Romance|Two teenagers with cancer share a profound love story.|5
+B0955|A Walk to Remember (Volume 11)|Nicholas Sparks|Romance|Young love is tested by a girl's terminal illness.|1
+B0956|Bridgerton: The Duke and I (Volume 11)|Julia Quinn|Romance|A lonely noblewoman and a duke form an unexpected partnership.|4
+B0957|Pride and Prejudice and Zombies (Volume 11)|Seth Grahame-Smith|Romance|Jane Austen's classic with added zombie apocalypse.|4
+B0958|The Time Traveler's Wife (Volume 11)|Audrey Niffenegger|Romance|A man with a condition that makes him time travel loves a woman.|5
+B0959|Beautiful (Volume 11)|Christina Lauren|Romance|A musician and an artist discover passion and healing.|5
+B0960|It Ends with Us (Volume 11)|Colleen Hoover|Romance|A woman faces domestic violence in her relationship.|2
+B0961|The Adventures of Sherlock Holmes (Volume 11)|Arthur Conan Doyle|Adventure|A collection of detective stories featuring the brilliant Sherlock Holmes.|1
+B0962|Around the World in Eighty Days (Volume 11)|Jules Verne|Adventure|A wealthy man races around the globe to win a wager.|5
+B0963|Journey to the Center of the Earth (Volume 11)|Jules Verne|Adventure|Explorers discover a hidden world beneath the Earth's surface.|1
+B0964|The Count of Monte Cristo (Volume 11)|Alexandre Dumas|Adventure|A wrongly imprisoned man escapes and seeks elaborate revenge.|2
+B0965|The Three Musketeers (Volume 11)|Alexandre Dumas|Adventure|A young man joins three musketeers in swashbuckling adventures.|1
+B0966|Treasure Island (Volume 11)|Robert Louis Stevenson|Adventure|A boy joins a search for pirate treasure on a dangerous island.|2
+B0967|The Bourne Identity (Volume 11)|Robert Ludlum|Thriller|A highly trained assassin with amnesia must discover who he is.|1
+B0968|The Bourne Supremacy (Volume 11)|Robert Ludlum|Thriller|Jason Bourne goes on the run while being hunted.|3
+B0969|The Bourne Ultimatum (Volume 11)|Robert Ludlum|Thriller|The final revelation of Jason Bourne's true identity.|2
+B0970|The Hunt for Red October (Volume 11)|Tom Clancy|Thriller|A Soviet submarine captain defects to the West.|2
+B0971|All the Light We Cannot See (Volume 11)|Anthony Doerr|Historical|A blind French girl and a German boy's lives intertwine during WWII.|2
+B0972|The Book Thief (Volume 11)|Markus Zusak|Historical|A girl steals books during Nazi Germany and shares them.|1
+B0973|The Nightingale (Volume 11)|Kristin Hannah|Historical|Two sisters survive and resist during the Nazi occupation of France.|4
+B0974|Code Name Verity (Volume 11)|Elizabeth Wein|Historical|Two girls in WWII are caught in a web of espionage and secrets.|1
+B0975|The Pillars of the Earth (Volume 11)|Ken Follett|Historical|An epic spanning a century of cathedral building and family drama.|2
+B0976|Wolf Hall (Volume 11)|Hilary Mantel|Historical|A reimagining of Thomas Cromwell's rise to power in Tudor England.|1
+B0977|I, Claudius (Volume 11)|Robert Graves|Historical|The autobiography of a Roman emperor navigating political treachery.|2
+B0978|Beloved (Volume 11)|Toni Morrison|Historical|A former slave living free is haunted by her traumatic past.|1
+B0979|The Underground Railroad (Volume 11)|Colson Whitehead|Historical|An alternate history where the Underground Railroad is a real train.|1
+B0980|Pachinko (Volume 11)|Min Jin Lee|Historical|Three generations of a Korean family endure colonization and war.|4
+B0981|Educated (Volume 11)|Tara Westover|Memoir|A woman raised by survivalists escapes to get an education.|1
+B0982|Becoming (Volume 11)|Michelle Obama|Memoir|The former First Lady's journey from Chicago to the White House.|3
+B0983|I Am Malala (Volume 11)|Malala Yousafzai|Biography|A girl's fight for education rights after a Taliban attack.|4
+B0984|The Diary of Anne Frank (Volume 11)|Anne Frank|Memoir|A Jewish girl's diary during the Nazi occupation of Holland.|1
+B0985|Long Walk to Freedom (Volume 11)|Nelson Mandela|Memoir|An anti-apartheid activist's struggle and path to presidency.|4
+B0986|My Life (Volume 11)|Bill Clinton|Memoir|The 42nd president reflects on his political career and personal life.|4
+B0987|A Brief History of My Family Curse (Volume 11)|Christopher Buckley|Memoir|A humorous family memoir filled with eccentric relatives.|5
+B0988|When Breath Becomes Air (Volume 11)|Paul Kalanithi|Memoir|A neurosurgeon confronts mortality when diagnosed with terminal cancer.|5
+B0989|Born a Crime (Volume 11)|Trevor Noah|Memoir|A South African comedian's childhood during apartheid.|5
+B0990|The Girl, Interrupted (Volume 11)|Susanna Kaysen|Memoir|A woman's memoir of mental illness and psychiatric hospitalization.|1
+B0991|To Kill a Mockingbird (Volume 12)|Harper Lee|Fiction|A gripping tale of racial injustice and childhood innocence in the American South.|2
+B0992|1984 (Volume 12)|George Orwell|Fiction|A dystopian novel about totalitarianism and surveillance in a bleak future world.|1
+B0993|The Great Gatsby (Volume 12)|F. Scott Fitzgerald|Fiction|A tragic love story set in the Jazz Age of 1920s New York.|2
+B0994|Pride and Prejudice (Volume 12)|Jane Austen|Romance|A witty romance about Elizabeth Bennet and the proud Mr. Darcy.|2
+B0995|Jane Eyre (Volume 12)|Charlotte Brontë|Romance|A gothic romance of a spirited governess and her mysterious employer.|2
+B0996|Wuthering Heights (Volume 12)|Emily Brontë|Gothic|A dark tale of passionate love and revenge on the Yorkshire moors.|1
+B0997|The Catcher in the Rye (Volume 12)|J.D. Salinger|Fiction|A coming-of-age story about troubled teenager Holden Caulfield.|4
+B0998|Moby-Dick (Volume 12)|Herman Melville|Adventure|An epic tale of Captain Ahab's obsession with hunting the white whale.|4
+B0999|Frankenstein (Volume 12)|Mary Shelley|Horror|A groundbreaking gothic novel about ambition and scientific hubris.|5
+B1000|The Picture of Dorian Gray (Volume 12)|Oscar Wilde|Gothic|A philosophical novel about beauty, morality, and corruption.|5
+B1001|Pather Panchali|Bibhutibhushan Bandyopadhyay|Classic|Pather Panchali (1929) by Bibhutibhushan Bandyopadhyay is a seminal Bengali bildungsroman and family drama (literary realism) detailing the impoverished life of young Apu, his sister Durga, and their parents in rural Bengal. It explores childhood innocence, harsh economic hardship, and loss, culminating in the family moving to Varanasi.|3
